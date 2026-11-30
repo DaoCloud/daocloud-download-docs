@@ -1,18 +1,38 @@
 ---
-MTPE: windsonsea
-date: 2026-05-12
 hide:
   - toc
 ---
 
-# Inference Acceleration
+# Turbo Inference
 
-This page provides offline installation packages for different versions of the inference acceleration module.
+Turbo Inference (InferY) is the control plane for managing inference services. InferX provides templates for accelerated model inference. InferY uses InferX templates to deploy model services, so offline deployments require compatible versions of both packages.
 
-## Download
+## Latest versions
+
+| Product | Version | Architecture | File Size | Package | Checksum File | Release Date |
+| ------- | ------- | ------------ | --------- | ------- | ------------- | ------------ |
+| InferX | v0.7.0 | AMD 64 | 21.47 GB | [:arrow_down: inferx_v0.7.0_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/inferx_v0.7.0_amd64.tar) | [:arrow_down: inferx_v0.7.0_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/inferx_v0.7.0_amd64_checksum.sha512sum) | 2026-11-24 |
+
+The InferY offline package will be available on this page after release.
+
+## Install Turbo Inference offline
+
+The InferY package contains the `infery` and `infery-agent` charts and their dependent images. It does not contain the InferX chart, model runtimes, or inference-service images. Prepare the matching InferX offline package separately before installation.
+
+1. Download the package and checksum file for the target architecture, then verify the package with `sha512sum --check`.
+
+2. Extract the package on a staging node and use charts-syncer to synchronize its charts and images to the target Helm/OCI repositories.
+
+3. Install or upgrade `infery` on the management cluster and `infery-agent` on each worker cluster. Keep existing values during upgrades and confirm which component owns Dynamo Operator, Gateway API, and InferencePool CRDs to avoid duplicate installation.
+
+For details, see [Install and upgrade Turbo Inference offline](https://docs.daocloud.io/drun/inferx/offline/).
+
+## InferX historical versions
+
+The following InferX packages are retained for existing environment installation and upgrades.
 
 | Version | Architecture | File Size | Package | Checksum File | Release Date |
-| ---- | --- | ------ | ------ | ------ | ------- |
+| ------- | ------------ | --------- | ------- | ------------- | ------------ |
 | [v0.6.1](../../inferx/intro/release-notes.md) | AMD 64 | 21.49 GB | [:arrow_down: inferx_v0.6.1_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/inferx_v0.6.1_amd64.tar) | [:arrow_down: inferx_v0.6.1_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/inferx_v0.6.1_amd64_checksum.sha512sum) | 2026-10-29 |
 | [v0.6.0](../../inferx/intro/release-notes.md) | AMD 64 | 21.48 GB | [:arrow_down: inferx_v0.6.0_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/inferx_v0.6.0_amd64.tar) | [:arrow_down: inferx_v0.6.0_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/inferx_v0.6.0_amd64_checksum.sha512sum) | 2026-10-19 |
 | [v0.5.0](../../inferx/intro/release-notes.md) | AMD 64 | 22.27 GB | [:arrow_down: inferx_v0.5.0_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/inferx_v0.5.0_amd64.tar) | [:arrow_down: inferx_v0.5.0_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/inferx_v0.5.0_amd64_checksum.sha512sum) | 2026-09-03 |
@@ -21,22 +41,16 @@ This page provides offline installation packages for different versions of the i
 | [v0.2.0](../../inferx/intro/release-notes.md) | AMD 64 | 10.77 GB | [:arrow_down: inferx_v0.2.0_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/inferx_v0.2.0_amd64.tar) | [:arrow_down: inferx_v0.2.0_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/inferx_v0.2.0_amd64_checksum.sha512sum) | 2026-05-12 |
 | [v0.1.0](../../inferx/intro/release-notes.md) | AMD 64 | 9.98 GB | [:arrow_down: inferx_v0.1.0_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/inferx_v0.1.0_amd64.tar) | [:arrow_down: inferx_v0.1.0_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/inferx_v0.1.0_amd64_checksum.sha512sum) | 2026-04-27 |
 
-## Verification
+## Verify the InferX offline package
 
-In the directory where the offline installation package and checksum file are downloaded (using `v0.2.0_amd64` as an example), run the following command to verify integrity:
+For InferX `v0.7.0`, run the following command in the directory containing the package and checksum file:
 
 ```sh
-echo "$(cat inferx_v0.2.0_amd64_checksum.sha512sum)" | sha512sum -c
+sha512sum --check inferx_v0.7.0_amd64_checksum.sha512sum
 ```
 
-If the verification succeeds, the output will look like:
+Successful verification prints:
 
 ```none
-inferx_v0.2.0_amd64.tar: ok
+inferx_v0.7.0_amd64.tar: OK
 ```
-
-## Installation
-
-Refer to the offline installation steps for the inference accelerator.
-If you have any license key-related questions, please contact the DaoCloud delivery team.
-Email info@daocloud.io or call 400 002 6898.
