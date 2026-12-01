@@ -83,7 +83,7 @@
 | | 虚拟机 | 1.43 GB | [:arrow_right: 下载页](./modules/virtnest.md) | 2025-07-01 |
 | 微服务 | 可观测性 | 1.83 GB | [:arrow_right: 下载页](./modules/insight.md) | 2026-10-09 |
 | | 仪表盘 | 51 MB | [:arrow_right: 下载页](./modules/ipavo.md) | 2026-11-25 |
-| | 微服务引擎 | 3.29 GB | [:arrow_right: 下载页](./modules/skoala.md) | 2026-10-27 |
+| | 微服务引擎 | 3.29 GB | [:arrow_right: 下载页](./modules/skoala.md) | 2026-11-30 |
 | | 服务网格 | 1.25 GB | [:arrow_right: 下载页](./modules/mspider.md) | 2026-11-30 |
 | 中间件 | Elasticsearch | 1.95 GB | [:arrow_right: 下载页](./modules/middleware/elasticsearch.md) | 2025-12-16 |
 | | Kafka | 1.29 GB | [:arrow_right: 下载页](./modules/middleware/kafka.md) | 2025-12-16 |
@@ -96,6 +96,7 @@
 | | RocketMQ | 961.70 MB | [:arrow_right: 下载页](./modules/middleware/rocketmq.md) | 2025-12-16 |
 | 云原生 AI | 大模型服务平台 | 1.42 GB | [:arrow_right: 下载页](./modules/hydra.md) | 2026-10-20 |
 | | AI Lab | 1.65 GB | [:arrow_right: 下载页](./modules/baize.md) | 2026-11-27 |
+| | 推理加速 | 21.47 GB | [:arrow_right: 下载页](./modules/inferx.md) | 2026-11-24 |
 | | ClawOS | 2.44 GB | [:arrow_right: 下载页](./modules/agentclaw.md) | 2026-10-28 |
 | 边缘计算 | 云边协同 | 107 MB | [:arrow_right: 下载页](./modules/kant.md) | 2025-06-23 |
 | 管理 | 全局管理 | 498.06 MB | [:arrow_right: 下载页](./modules/ghippo.md) | 2026-11-20 |
