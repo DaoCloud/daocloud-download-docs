@@ -78,7 +78,7 @@
 | | 安全管理 | 167.29 MB | [:arrow_right: 下载页](./modules/dowl.md) | 2023-11-26 |
 | | 多云编排 | 663.57 MB | [:arrow_right: 下载页](./modules/kairship.md) | 2024-10-09 |
 | | 镜像仓库 | 304.16 MB | [:arrow_right: 下载页](./modules/kangaroo.md) | 2026-11-25 |
-| | 云原生网络 | 63.76 MB | [:arrow_right: 下载页](./modules/spidernet.md) | 2025-07-31 |
+| | 云原生网络 | 63.76 MB | [:arrow_right: 下载页](./modules/spidernet.md) | 2026-11-16 |
 | | 云原生存储 | 1.62 GB | [:arrow_right: 下载页](./modules/hwameistor.md)| 2023-11-06 |
 | | 虚拟机 | 1.43 GB | [:arrow_right: 下载页](./modules/virtnest.md) | 2026-12-01 |
 | 微服务 | 可观测性 | 1.83 GB | [:arrow_right: 下载页](./modules/insight.md) | 2026-10-09 |
@@ -94,7 +94,7 @@
 | | RabbitMQ |423.20 MB| [:arrow_right: 下载页](./modules/middleware/rabbitmq.md) |2026-09-28|
 | | Redis | 607.47 MB | [:arrow_right: 下载页](./modules/middleware/redis.md) | 2025-12-16 |
 | | RocketMQ | 961.70 MB | [:arrow_right: 下载页](./modules/middleware/rocketmq.md) | 2025-12-16 |
-| 云原生 AI | 大模型服务平台 | 1.42 GB | [:arrow_right: 下载页](./modules/hydra.md) | 2026-10-20 |
+| 云原生 AI | 大模型服务平台 | 6.86 GB | [:arrow_right: 下载页](./modules/hydra.md) | 2026-11-27 |
 | | AI Lab | 1.65 GB | [:arrow_right: 下载页](./modules/baize.md) | 2026-11-30 |
 | | 推理加速 | 21.47 GB | [:arrow_right: 下载页](./modules/inferx.md) | 2026-11-24 |
 | | ClawOS | 2.44 GB | [:arrow_right: 下载页](./modules/agentclaw.md) | 2026-10-28 |

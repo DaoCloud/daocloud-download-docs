@@ -83,7 +83,7 @@ The numerous modules can be downloaded separately to upgrade each module on dema
 | | Security Management | 167.29 MB | [:arrow_right: Go to Download](./modules/dowl.md) | 2023-11-26 |
 | | MultiCloud Management | 663.57 MB | [:arrow_right: Go to Download](./modules/kairship.md) | 2024-10-09 |
 | | Container Registry | 304.16 MB | [:arrow_right: Go to Download](./modules/kangaroo.md) | 2026-11-25 |
-| | Network | 63.76 MB | [:arrow_right: Go to Download](./modules/spidernet.md) | 2025-07-31 |
+| | Network | 52.14 MB | [:arrow_right: Go to Download](./modules/spidernet.md) | 2026-11-16 |
 | | Storage | 1.62 GB | [:arrow_right: Go to Download](./modules/hwameistor.md)| 2023-11-06 |
 | | Virtual Machine | 1.43 GB | [:arrow_right: Go to Download](./modules/virtnest.md) | 2026-12-01 |
 | Microservice | Insight | 1.83 GB | [:arrow_right: Go to Download](./modules/insight.md) | 2026-10-09 |
@@ -99,7 +99,7 @@ The numerous modules can be downloaded separately to upgrade each module on dema
 | | RabbitMQ | 423.20 MB | [:arrow_right: Go to Download](./modules/middleware/rabbitmq.md) | 2026-09-28 |
 | | Redis | 607.47 MB | [:arrow_right: Go to Download](./modules/middleware/redis.md) | 2025-12-16 |
 | | RocketMQ | 961.70 MB | [:arrow_right: Go to Download](./modules/middleware/rocketmq.md) | 2025-12-16 |
-| Cloud Native AI | LLM Studio | 1.42 GB | [:arrow_right: Go to Download](./modules/hydra.md) | 2026-10-20 |
+| Cloud Native AI | LLM Studio | 6.86 GB | [:arrow_right: Go to Download](./modules/hydra.md) | 2026-11-27 |
 | | AI Lab | 1.65 GB | [:arrow_right: Go to Download](./modules/baize.md) | 2026-11-30 |
 | | Turbo Inference | 21.47 GB | [:arrow_right: Go to Download](./modules/inferx.md) | 2026-11-24 |
 | | ClawOS | 2.44 GB | [:arrow_right: Go to Download](./modules/agentclaw.md) | 2026-10-28 |
