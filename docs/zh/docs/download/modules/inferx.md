@@ -11,9 +11,9 @@ hide:
 
 | 产品 | 版本 | 架构 | 文件大小 | 安装包 | 校验文件 | 更新日期 |
 | ---- | ---- | ---- | ------ | ------ | ------ | ------- |
+| InferY | v0.1.0 | <font color=green>ARM 64</font> | 281.43 MB | [:arrow_down: infery_v0.1.0_arm64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/infery_v0.1.0_arm64.tar) | [:arrow_down: infery_v0.1.0_arm64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/infery_v0.1.0_arm64_checksum.sha512sum) | 2026-12-02 |
+| InferY | v0.1.0 | AMD 64 | 300.30 MB | [:arrow_down: infery_v0.1.0_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/infery_v0.1.0_amd64.tar) | [:arrow_down: infery_v0.1.0_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/infery_v0.1.0_amd64_checksum.sha512sum) | 2026-12-02 |
 | InferX | v0.7.0 | AMD 64 | 21.47 GB | [:arrow_down: inferx_v0.7.0_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/inferx_v0.7.0_amd64.tar) | [:arrow_down: inferx_v0.7.0_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/inferx_v0.7.0_amd64_checksum.sha512sum) | 2026-11-24 |
-
-<!-- InferY 离线包发布后将在本页提供下载。 -->
 
 ??? note "展开查看 InferX 历史版本"
 
