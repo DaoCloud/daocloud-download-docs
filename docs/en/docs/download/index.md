@@ -77,7 +77,7 @@ The numerous modules can be downloaded separately to upgrade each module on dema
 | Channel | Modules | Size | Download | Date |
 | ------- | ------- | ---- | -------- | ---- |
 | Workbench | Workbench | 477.05 MB | [:arrow_right: Go to Download](./modules/amamba.md) | 2026-11-27 |
-| Container | Container Management | 792.10 MB | [:arrow_right: Go to Download](./modules/kpanda.md) | 2026-11-03 |
+| Container | Container Management | 792.10 MB | [:arrow_right: Go to Download](./modules/kpanda.md) | 2026-12-02 |
 | | Cluster Inspection | 174.30 MB | [:arrow_right: Go to Download](./modules/kcollie.md) | 2024-09-29 |
 | | Application Backup | 85.06 MB | [:arrow_right: Go to Download](./modules/kcoral.md) | 2024-12-03 |
 | | Security Management | 167.29 MB | [:arrow_right: Go to Download](./modules/dowl.md) | 2023-11-26 |
@@ -86,7 +86,7 @@ The numerous modules can be downloaded separately to upgrade each module on dema
 | | Network | 52.14 MB | [:arrow_right: Go to Download](./modules/spidernet.md) | 2026-11-16 |
 | | Storage | 1.62 GB | [:arrow_right: Go to Download](./modules/hwameistor.md)| 2023-11-06 |
 | | Virtual Machine | 1.43 GB | [:arrow_right: Go to Download](./modules/virtnest.md) | 2026-12-01 |
-| Microservice | Insight | 1.83 GB | [:arrow_right: Go to Download](./modules/insight.md) | 2026-10-09 |
+| Microservice | Insight | 1.83 GB | [:arrow_right: Go to Download](./modules/insight.md) | 2026-12-02 |
 | | Ipavo | 53.13 MB | [:arrow_right: Go to Download](./modules/ipavo.md) | 2026-11-27 |
 | | Microservice Engine | 3.29 GB | [:arrow_right: Go to Download](./modules/skoala.md) | 2026-11-30 |
 | | Service Mesh | 1.05 GB | [:arrow_right: Go to Download](./modules/mspider.md) | 2026-11-30 |
@@ -104,8 +104,8 @@ The numerous modules can be downloaded separately to upgrade each module on dema
 | | Turbo Inference | 21.47 GB | [:arrow_right: Go to Download](./modules/inferx.md) | 2026-11-24 |
 | | ClawOS | 2.44 GB | [:arrow_right: Go to Download](./modules/agentclaw.md) | 2026-10-28 |
 | Edge Computing | Cloud Edge Collaboration | 107 MB | [:arrow_right: Go to Download](./modules/kant.md) | 2025-06-23 |
-| Management | Global Management | 498.06 MB | [:arrow_right: Go to Download](./modules/ghippo.md) | 2026-11-20 |
-| | Operations Management | 124.49 MB | [:arrow_right: Go to Download](./modules/gmagpie.md) | 2026-06-27 |
+| Management | Global Management | 498.06 MB | [:arrow_right: Go to Download](./modules/ghippo.md) | 2026-12-02 |
+| | Operations Management | 124.49 MB | [:arrow_right: Go to Download](./modules/gmagpie.md) | 2026-12-03 |
 | | Device Management | 47.89 MB | [:arrow_right: Go to Download](./modules/topohub.md) | 2025-06-27 |
 
 !!! note
