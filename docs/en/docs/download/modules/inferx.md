@@ -7,13 +7,13 @@ hide:
 
 Turbo Inference (InferY) is the control plane for managing inference services. InferX provides templates for accelerated model inference. InferY uses InferX templates to deploy model services, so offline deployments require compatible versions of both packages.
 
-## Latest version
+## Latest versions
 
 | Product | Version | Architecture | File Size | Package | Checksum File | Release Date |
 | ------- | ------- | ------------ | --------- | ------- | ------------- | ------------ |
+| InferY | v0.1.0 | <font color=green>ARM 64</font> | 281.43 MB | [:arrow_down: infery_v0.1.0_arm64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/infery_v0.1.0_arm64.tar) | [:arrow_down: infery_v0.1.0_arm64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/infery_v0.1.0_arm64_checksum.sha512sum) | 2026-12-02 |
+| InferY | v0.1.0 | AMD 64 | 300.30 MB | [:arrow_down: infery_v0.1.0_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/infery_v0.1.0_amd64.tar) | [:arrow_down: infery_v0.1.0_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/infery_v0.1.0_amd64_checksum.sha512sum) | 2026-12-02 |
 | InferX | v0.7.0 | AMD 64 | 21.47 GB | [:arrow_down: inferx_v0.7.0_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/inferx_v0.7.0_amd64.tar) | [:arrow_down: inferx_v0.7.0_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/inferx_v0.7.0_amd64_checksum.sha512sum) | 2026-11-24 |
-
-<!-- The InferY offline package will be available on this page after release. -->
 
 ??? note "Click to view InferX historical releases"
 
