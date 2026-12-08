@@ -6,8 +6,8 @@
 
 | 最新离线包 | 版本 | 文件大小 | 下载 | 更新日期 |
 | ------ | ---- | ---- | ---- |-------- |
-| prerequisite_v0.46.0_amd64.tar.gz | v0.46.0 | 143.45 MB | [:arrow_down: 下载](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/dce5/prerequisite_v0.46.0_amd64.tar.gz) | 2026-11-12 |
-| prerequisite_v0.46.0_arm64.tar.gz | v0.46.0 | 129.49 MB | [:arrow_down: 下载](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/dce5/prerequisite_v0.46.0_arm64.tar.gz) | 2026-11-12 |
+| prerequisite_v1.47.0_amd64.tar.gz | v1.47.0 | 150.62 MB | [:arrow_down: 下载](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/dce5/prerequisite_v1.47.0_amd64.tar.gz) | 2026-12-08 |
+| prerequisite_v1.47.0_arm64.tar.gz | v1.47.0 | 133.98 MB | [:arrow_down: 下载](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/dce5/prerequisite_v1.47.0_arm64.tar.gz) | 2026-12-08 |
 
 !!! tip
 
@@ -19,8 +19,8 @@
 
 | 最新离线包 | 版本 | 下载 | 更新日期 |
 | ----- | ----- | ---- | --------- |
-| offline-v0.46.0-arm64.tar | v0.46.0 | [:arrow_right: 下载页](./tf/tf-installer-v0.46.0.md) | 2026-11-12 |
-| offline-v0.46.0-amd64.tar | v0.46.0 | [:arrow_right: 下载页](./tf/tf-installer-v0.46.0.md) | 2026-11-12 |
+| offline-v1.47.0-arm64.tar | v1.47.0 | [:arrow_right: 下载页](./tf/tf-installer-v1.47.0.md) | 2026-12-08 |
+| offline-v1.47.0-amd64.tar | v1.47.0 | [:arrow_right: 下载页](./tf/tf-installer-v1.47.0.md) | 2026-12-08 |
 
 ## 下载 d.run AI 操作系统
 
@@ -28,8 +28,8 @@
 
 | 最新离线包 | 版本 | 下载 | 更新日期 |
 | ----- | ----- | ---- | --------- |
-| offline-v0.46.0-arm64.tar | v0.46.0 | [:arrow_right: 下载页](./drun/drun-installer-v0.46.0.md) | 2026-11-12 |
-| offline-v0.46.0-amd64.tar | v0.46.0 | [:arrow_right: 下载页](./drun/drun-installer-v0.46.0.md) | 2026-11-12 |
+| offline-v1.47.0-arm64.tar | v1.47.0 | [:arrow_right: 下载页](./drun/drun-installer-v1.47.0.md) | 2026-12-08 |
+| offline-v1.47.0-amd64.tar | v1.47.0 | [:arrow_right: 下载页](./drun/drun-installer-v1.47.0.md) | 2026-12-08 |
 
 ## 下载 DaoCloud Enterprise
 
@@ -39,8 +39,8 @@
 
 | 最新离线包 | 版本 | 下载 | 更新日期 |
 | -------- | ---- | --- | ------- |
-| offline-community-v0.46.0-arm64.tar | v0.46.0 | [:arrow_right: 下载页](./free/dce5-installer-v0.46.0.md) | 2026-11-12 |
-| offline-community-v0.46.0-amd64.tar | v0.46.0 | [:arrow_right: 下载页](./free/dce5-installer-v0.46.0.md) | 2026-11-12 |
+| offline-community-v1.47.0-arm64.tar | v1.47.0 | [:arrow_right: 下载页](./free/dce5-installer-v1.47.0.md) | 2026-12-08 |
+| offline-community-v1.47.0-amd64.tar | v1.47.0 | [:arrow_right: 下载页](./free/dce5-installer-v1.47.0.md) | 2026-12-08 |
 
 ### 下载 DCE 商业版
 
@@ -48,8 +48,8 @@
 
 | 最新离线包 | 版本 | 下载 | 更新日期 |
 | ----- | ----- | ---- | --------- |
-| offline-v0.46.0-arm64.tar | v0.46.0 | [:arrow_right: 下载页](./business/dce5-installer-v0.46.0.md) | 2026-11-12 |
-| offline-v0.46.0-amd64.tar | v0.46.0 | [:arrow_right: 下载页](./business/dce5-installer-v0.46.0.md) | 2026-11-12 |
+| offline-v1.47.0-arm64.tar | v1.47.0 | [:arrow_right: 下载页](./business/dce5-installer-v1.47.0.md) | 2026-12-08 |
+| offline-v1.47.0-amd64.tar | v1.47.0 | [:arrow_right: 下载页](./business/dce5-installer-v1.47.0.md) | 2026-12-08 |
 
 ## 下载 Addon 离线包
 
