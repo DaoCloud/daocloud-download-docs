@@ -11,8 +11,8 @@ Currently, only offline packages are provided in the download center. For online
 
 | Latest Package | Version | Size | Download | Date |
 | ------ | ---- | ---- | ---- |-------- |
-| prerequisite_v0.46.0_amd64.tar.gz | v0.46.0 | 143.45 MB | [:arrow_down: Download](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/dce5/prerequisite_v0.46.0_amd64.tar.gz) | 2026-11-12 |
-| prerequisite_v0.46.0_arm64.tar.gz | v0.46.0 | 129.49 MB | [:arrow_down: Download](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/dce5/prerequisite_v0.46.0_arm64.tar.gz) | 2026-11-12 |
+| prerequisite_v1.47.0_amd64.tar.gz | v1.47.0 | 150.62 MB | [:arrow_down: Download](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/dce5/prerequisite_v1.47.0_amd64.tar.gz) | 2026-12-08 |
+| prerequisite_v1.47.0_arm64.tar.gz | v1.47.0 | 133.98 MB | [:arrow_down: Download](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/dce5/prerequisite_v1.47.0_arm64.tar.gz) | 2026-12-08 |
 
 !!! tip
 
@@ -24,8 +24,8 @@ This product is suitable for producing efficient and profitable token factory. S
 
 | Latest Package | Version | Download | Date |
 | ----- | ----- | ---- | --------- |
-| offline-v0.46.0-arm64.tar | v0.46.0 | [:arrow_right: Go to Download](./tf/tf-installer-v0.46.0.md) | 2026-11-12 |
-| offline-v0.46.0-amd64.tar | v0.46.0 | [:arrow_right: Go to Download](./tf/tf-installer-v0.46.0.md) | 2026-11-12 |
+| offline-v0.46.0-arm64.tar | v1.47.0 | [:arrow_right: Go to Download](./tf/tf-installer-v1.47.0.md) | 2026-11-12 |
+| offline-v0.46.0-amd64.tar | v1.47.0 | [:arrow_right: Go to Download](./tf/tf-installer-v1.47.0.md) | 2026-11-12 |
 
 ## Download d.run AI OS
 
@@ -33,8 +33,8 @@ This product is suitable for delivering stable and efficient AI services to all 
 
 | Latest Package | Version | Download | Date |
 | ----- | ----- | ---- | --------- |
-| offline-v0.46.0-arm64.tar | v0.46.0 | [:arrow_right: Go to Download](./drun/drun-installer-v0.46.0.md) | 2026-11-12 |
-| offline-v0.46.0-amd64.tar | v0.46.0 | [:arrow_right: Go to Download](./drun/drun-installer-v0.46.0.md) | 2026-11-12 |
+| offline-v0.46.0-arm64.tar | v1.47.0 | [:arrow_right: Go to Download](./drun/drun-installer-v1.47.0.md) | 2026-11-12 |
+| offline-v0.46.0-amd64.tar | v1.47.0 | [:arrow_right: Go to Download](./drun/drun-installer-v1.47.0.md) | 2026-11-12 |
 
 ## Download DaoCloud Enterprise
 
@@ -44,8 +44,8 @@ This version is dedicated to the community and is available for free trial. See 
 
 | Latest Package | Version | Download | Date |
 | -------- | ---- | --- | ------- |
-| offline-community-v0.46.0-arm64.tar | v0.46.0 | [:arrow_right: Go to Download](./free/dce5-installer-v0.46.0.md) | 2026-11-12 |
-| offline-community-v0.46.0-amd64.tar | v0.46.0 | [:arrow_right: Go to Download](./free/dce5-installer-v0.46.0.md) | 2026-11-12 |
+| offline-community-v0.46.0-arm64.tar | v1.47.0 | [:arrow_right: Go to Download](./free/dce5-installer-v1.47.0.md) | 2026-11-12 |
+| offline-community-v0.46.0-amd64.tar | v1.47.0 | [:arrow_right: Go to Download](./free/dce5-installer-v1.47.0.md) | 2026-11-12 |
 
 ### Download DCE Enterprise
 
@@ -53,8 +53,8 @@ This version is suitable for private cloud, hybrid cloud, multicloud, microservi
 
 | Latest Package | Version | Download | Date |
 | ----- | ----- | ---- | --------- |
-| offline-v0.46.0-arm64.tar | v0.46.0 | [:arrow_right: Go to Download](./business/dce5-installer-v0.46.0.md) | 2026-11-12 |
-| offline-v0.46.0-amd64.tar | v0.46.0 | [:arrow_right: Go to Download](./business/dce5-installer-v0.46.0.md) | 2026-11-12 |
+| offline-v0.46.0-arm64.tar | v1.47.0 | [:arrow_right: Go to Download](./business/dce5-installer-v1.47.0.md) | 2026-11-12 |
+| offline-v0.46.0-amd64.tar | v1.47.0 | [:arrow_right: Go to Download](./business/dce5-installer-v1.47.0.md) | 2026-11-12 |
 
 ## Download Addons
 
@@ -62,13 +62,13 @@ DaoCloud provides Addons for different use cases, which can be downloaded as nee
 
 | Latest Package | Version | Download | Date |
 |--------| ---- | --- | --------- |
-| jenkins-addon-offline-package-v0.46.0-arm64.tar.gz | v0.46.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
-| jenkins-addon-offline-package-v0.46.0-amd64.tar.gz | v0.46.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
-| metax-addon-offline-package-v0.46.0-amd64.tar.gz | v0.46.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
-| gpu-addon-offline-package-v0.46.0-arm64.tar.gz | v0.46.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
-| gpu-addon-offline-package-v0.46.0-amd64.tar.gz | v0.46.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
-| standard-addon-offline-package-v0.46.0-arm64.tar.gz | v0.46.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
-| standard-addon-offline-package-v0.46.0-amd64.tar.gz | v0.46.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
+| jenkins-addon-offline-package-v0.46.0-arm64.tar.gz | v1.47.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
+| jenkins-addon-offline-package-v0.46.0-amd64.tar.gz | v1.47.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
+| metax-addon-offline-package-v0.46.0-amd64.tar.gz | v1.47.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
+| gpu-addon-offline-package-v0.46.0-arm64.tar.gz | v1.47.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
+| gpu-addon-offline-package-v0.46.0-amd64.tar.gz | v1.47.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
+| standard-addon-offline-package-v0.46.0-arm64.tar.gz | v1.47.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
+| standard-addon-offline-package-v0.46.0-amd64.tar.gz | v1.47.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
 
 ## Download Modules
 
@@ -151,6 +151,9 @@ This section provides the offline documentation PDFs of each module for viewing 
 | | [Global Management](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/ghippo.pdf) | 13.98 MB | 2026-10-28 | Roles, permissions, and global settings |
 | All Modules | **[Docx for all above modules](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/docx.zip)** | 435.71 MB | 2026-10-28 | Includes all Docx files corresponding to the above PDFs |
 | | **[PDF for all above modules](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/pdf.zip)** | 320.72 MB | 2026-10-28 | Collection of all the above PDFs |
+| Complete Products | [DCE Product Manual](https://harbor-test2.cn-sh2.ufileos.com/docs/download/dce.docx) | 296.1 MB | 2026-10-28 | Docx compilation of 14 DCE modules, 1,826 pages |
+| | [d.run AI OS Product Manual](https://harbor-test2.cn-sh2.ufileos.com/docs/download/drun.docx) | 227.8 MB | 2026-10-28 | Docx compilation of all d.run AI modules, 2,927 pages |
+| | [d.run Token Factory Product Manual](https://harbor-test2.cn-sh2.ufileos.com/docs/download/tf.docx) | 356.8 MB | 2026-10-28 | Docx compilation of all Token Factory modules, 1,994 pages |
 
 !!! tip
 
