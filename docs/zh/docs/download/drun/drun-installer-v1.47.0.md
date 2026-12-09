@@ -79,7 +79,7 @@ d.run AI 操作系统包含以下模块，按需即插即用满足各类应用�
 | 模块 | 介绍 | 最新动态 |
 | ---- | --- | ------ |
 | ClawOS | 多智能体运行和治理平台 | [v0.8.0](../../drun/clawos/workspace/index.md) |
-| 大模型服务平台 | 提供从模型部署到运维管理的全生命周期服务，帮助企业和开发者高效地接入和使用各类大模型能力 | [v0.21.1](../../hydra/intro/release-notes.md#v0211) |
+| 大模型服务平台 | 提供从模型部署到运维管理的全生命周期服务，帮助企业和开发者高效地接入和使用各类大模型能力 | [v0.21.3](../../hydra/intro/release-notes.md#v0213) |
 | AI Lab | 训推一体化平台，算力资源统一调度，简化 AI 应用开发和部署 | [v0.32.1](../../baize/intro/release-notes.md#v0321) |
 | 容器管理 | 管理集群、节点、工作负载、Helm 应用、CRD、命名空间等 K8s 核心功能 | [v0.52.0](../../kpanda/intro/release-notes.md#v0520) |
 | 设备管理 | 面向智算中心打造的 Kubernetes 云原生基础设施管理组件，能够统一管理主机、交换机等硬件资源 | [v0.17.0](../../topohub/intro/release-notes.md#v0170) |
