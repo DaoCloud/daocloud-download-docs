@@ -24,8 +24,8 @@ This product is suitable for producing efficient and profitable token factory. S
 
 | Latest Package | Version | Download | Date |
 | ----- | ----- | ---- | --------- |
-| offline-v0.46.0-arm64.tar | v1.47.0 | [:arrow_right: Go to Download](./tf/tf-installer-v1.47.0.md) | 2026-11-12 |
-| offline-v0.46.0-amd64.tar | v1.47.0 | [:arrow_right: Go to Download](./tf/tf-installer-v1.47.0.md) | 2026-11-12 |
+| offline-v1.47.0-arm64.tar | v1.47.0 | [:arrow_right: Go to Download](./tf/tf-installer-v1.47.0.md) | 2026-12-08 |
+| offline-v1.47.0-amd64.tar | v1.47.0 | [:arrow_right: Go to Download](./tf/tf-installer-v1.47.0.md) | 2026-12-08 |
 
 ## Download d.run AI OS
 
@@ -33,8 +33,8 @@ This product is suitable for delivering stable and efficient AI services to all 
 
 | Latest Package | Version | Download | Date |
 | ----- | ----- | ---- | --------- |
-| offline-v0.46.0-arm64.tar | v1.47.0 | [:arrow_right: Go to Download](./drun/drun-installer-v1.47.0.md) | 2026-11-12 |
-| offline-v0.46.0-amd64.tar | v1.47.0 | [:arrow_right: Go to Download](./drun/drun-installer-v1.47.0.md) | 2026-11-12 |
+| offline-v1.47.0-arm64.tar | v1.47.0 | [:arrow_right: Go to Download](./drun/drun-installer-v1.47.0.md) | 2026-12-08 |
+| offline-v1.47.0-amd64.tar | v1.47.0 | [:arrow_right: Go to Download](./drun/drun-installer-v1.47.0.md) | 2026-12-08 |
 
 ## Download DaoCloud Enterprise
 
@@ -44,8 +44,8 @@ This version is dedicated to the community and is available for free trial. See 
 
 | Latest Package | Version | Download | Date |
 | -------- | ---- | --- | ------- |
-| offline-community-v0.46.0-arm64.tar | v1.47.0 | [:arrow_right: Go to Download](./free/dce5-installer-v1.47.0.md) | 2026-11-12 |
-| offline-community-v0.46.0-amd64.tar | v1.47.0 | [:arrow_right: Go to Download](./free/dce5-installer-v1.47.0.md) | 2026-11-12 |
+| offline-community-v1.47.0-arm64.tar | v1.47.0 | [:arrow_right: Go to Download](./free/dce5-installer-v1.47.0.md) | 2026-12-08 |
+| offline-community-v1.47.0-amd64.tar | v1.47.0 | [:arrow_right: Go to Download](./free/dce5-installer-v1.47.0.md) | 2026-12-08 |
 
 ### Download DCE Enterprise
 
@@ -53,8 +53,8 @@ This version is suitable for private cloud, hybrid cloud, multicloud, microservi
 
 | Latest Package | Version | Download | Date |
 | ----- | ----- | ---- | --------- |
-| offline-v0.46.0-arm64.tar | v1.47.0 | [:arrow_right: Go to Download](./business/dce5-installer-v1.47.0.md) | 2026-11-12 |
-| offline-v0.46.0-amd64.tar | v1.47.0 | [:arrow_right: Go to Download](./business/dce5-installer-v1.47.0.md) | 2026-11-12 |
+| offline-v1.47.0-arm64.tar | v1.47.0 | [:arrow_right: Go to Download](./business/dce5-installer-v1.47.0.md) | 2026-12-08 |
+| offline-v1.47.0-amd64.tar | v1.47.0 | [:arrow_right: Go to Download](./business/dce5-installer-v1.47.0.md) | 2026-12-08 |
 
 ## Download Addons
 
@@ -62,13 +62,13 @@ DaoCloud provides Addons for different use cases, which can be downloaded as nee
 
 | Latest Package | Version | Download | Date |
 |--------| ---- | --- | --------- |
-| jenkins-addon-offline-package-v0.46.0-arm64.tar.gz | v1.47.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
-| jenkins-addon-offline-package-v0.46.0-amd64.tar.gz | v1.47.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
-| metax-addon-offline-package-v0.46.0-amd64.tar.gz | v1.47.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
-| gpu-addon-offline-package-v0.46.0-arm64.tar.gz | v1.47.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
-| gpu-addon-offline-package-v0.46.0-amd64.tar.gz | v1.47.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
-| standard-addon-offline-package-v0.46.0-arm64.tar.gz | v1.47.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
-| standard-addon-offline-package-v0.46.0-amd64.tar.gz | v1.47.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
+| jenkins-addon-offline-package-v0.46.0-arm64.tar.gz | v0.46.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
+| jenkins-addon-offline-package-v0.46.0-amd64.tar.gz | v0.46.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
+| metax-addon-offline-package-v0.46.0-amd64.tar.gz | v0.46.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
+| gpu-addon-offline-package-v0.46.0-arm64.tar.gz | v0.46.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
+| gpu-addon-offline-package-v0.46.0-amd64.tar.gz | v0.46.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
+| standard-addon-offline-package-v0.46.0-arm64.tar.gz | v0.46.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
+| standard-addon-offline-package-v0.46.0-amd64.tar.gz | v0.46.0 | [:arrow_right: Go to Download](./addon/v0.46.0.md) | 2026-11-19 |
 
 ## Download Modules
 
