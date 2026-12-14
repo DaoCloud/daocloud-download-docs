@@ -95,7 +95,7 @@
 | | Redis | 607.47 MB | [:arrow_right: 下载页](./modules/middleware/redis.md) | 2025-12-16 |
 | | RocketMQ | 961.70 MB | [:arrow_right: 下载页](./modules/middleware/rocketmq.md) | 2025-12-16 |
 | 云原生 AI | 大模型服务平台 | 6.86 GB | [:arrow_right: 下载页](./modules/hydra.md) | 2026-11-27 |
-| | AI Lab | 1.65 GB | [:arrow_right: 下载页](./modules/baize.md) | 2026-12-08 |
+| | AI Lab | 1.65 GB | [:arrow_right: 下载页](./modules/baize.md) | 2026-12-11 |
 | | 推理加速 | 21.47 GB | [:arrow_right: 下载页](./modules/inferx.md) | 2026-11-24 |
 | | ClawOS | 2.44 GB | [:arrow_right: 下载页](./modules/agentclaw.md) | 2026-10-28 |
 | 边缘计算 | 云边协同 | 107 MB | [:arrow_right: 下载页](./modules/kant.md) | 2025-06-23 |
