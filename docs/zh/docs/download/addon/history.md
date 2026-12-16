@@ -10,6 +10,13 @@ hide:
 
 | 文件名称 | 版本 | 架构 | 文件大小 | 下载 | 更新日期 |
 | ------- | --- | ---- | ------ | --- | ------- |
+| jenkins-addon-offline-package-v0.47.0-arm64.tar.gz | v0.47.0 | ARM 64 | 6.53GB | [:arrow_right: 下载页](./v0.47.0.md) | 2026-12-15 |
+| jenkins-addon-offline-package-v0.47.0-amd64.tar.gz | v0.47.0 | AMD 64 | 6.89GB | [:arrow_right: 下载页](./v0.47.0.md) | 2026-12-15 |
+| metax-addon-offline-package-v0.47.0-amd64.tar.gz | v0.47.0 | AMD 64 | 4.12GB | [:arrow_right: 下载页](./v0.47.0.md) | 2026-12-15 |
+| gpu-addon-offline-package-v0.47.0-arm64.tar.gz | v0.47.0 | ARM 64 | 30.73GB | [:arrow_right: 下载页](./v0.47.0.md) | 2026-12-15 |
+| gpu-addon-offline-package-v0.47.0-amd64.tar.gz | v0.47.0 | AMD 64 | 30.47GB | [:arrow_right: 下载页](./v0.47.0.md) | 2026-12-15 |
+| standard-addon-offline-package-v0.47.0-arm64.tar.gz | v0.47.0 | ARM 64 | 28.53GB | [:arrow_right: 下载页](./v0.47.0.md) | 2026-12-15 |
+| standard-addon-offline-package-v0.47.0-amd64.tar.gz | v0.47.0 | AMD 64 | 38.65GB | [:arrow_right: 下载页](./v0.47.0.md) | 2026-12-15 |
 | jenkins-addon-offline-package-v0.46.0-arm64.tar.gz | v0.46.0 | <font color="green">ARM 64</font> | 6.53 GB | [:arrow_right: 下载页](./v0.46.0.md) | 2026-11-19 |
 | jenkins-addon-offline-package-v0.46.0-amd64.tar.gz | v0.46.0 | AMD 64 | 6.89 GB | [:arrow_right: 下载页](./v0.46.0.md) | 2026-11-19 |
 | metax-addon-offline-package-v0.46.0-amd64.tar.gz | v0.46.0 | AMD 64 | 4.12 GB | [:arrow_right: 下载页](./v0.46.0.md) | 2026-11-19 |
