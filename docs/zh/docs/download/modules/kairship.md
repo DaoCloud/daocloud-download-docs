@@ -38,7 +38,7 @@ echo "$(cat kairship_v0.11.0_amd64_checksum.sha512sum)" | sha512sum -c
 校验成功后打印结果类似于：
 
 ```none
-kairship_v0.4.0_amd64.tar: ok
+kairship_v0.11.0_amd64.tar: ok
 ```
 
 ## 安装

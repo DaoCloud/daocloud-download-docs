@@ -12,6 +12,13 @@ You can choose and download the one you need.
 
 | Filename | Version | Architecture | Size | Download | Date |
 | -------- | ------- | ------------ | ---- | -------- | ---- |
+| jenkins-addon-offline-package-v0.47.0-arm64.tar.gz | v0.47.0 | <font color="green">ARM 64</font> | 6.53 GB | [:arrow_right: Go to Download](./v0.47.0.md) | 2026-12-15 |
+| jenkins-addon-offline-package-v0.47.0-amd64.tar.gz | v0.47.0 | AMD 64 | 6.89 GB | [:arrow_right: Go to Download](./v0.47.0.md) | 2026-12-15 |
+| metax-addon-offline-package-v0.47.0-amd64.tar.gz | v0.47.0 | AMD 64 | 4.12 GB | [:arrow_right: Go to Download](./v0.47.0.md) | 2026-12-15 |
+| gpu-addon-offline-package-v0.47.0-arm64.tar.gz | v0.47.0 | <font color="green">ARM 64</font> | 30.73 GB | [:arrow_right: Go to Download](./v0.47.0.md) | 2026-12-15 |
+| gpu-addon-offline-package-v0.47.0-amd64.tar.gz | v0.47.0 | AMD 64 | 30.47 GB | [:arrow_right: Go to Download](./v0.47.0.md) | 2026-12-15 |
+| standard-addon-offline-package-v0.47.0-arm64.tar.gz | v0.47.0 | <font color="green">ARM 64</font> | 28.53 GB | [:arrow_right: Go to Download](./v0.47.0.md) | 2026-12-15 |
+| standard-addon-offline-package-v0.47.0-amd64.tar.gz | v0.47.0 | AMD 64 | 38.65 GB | [:arrow_right: Go to Download](./v0.47.0.md) | 2026-12-15 |
 | jenkins-addon-offline-package-v0.46.0-arm64.tar.gz | v0.46.0 | <font color="green">ARM 64</font> | 6.53 GB | [:arrow_right: Go to Download](./v0.46.0.md) | 2026-11-19 |
 | jenkins-addon-offline-package-v0.46.0-amd64.tar.gz | v0.46.0 | AMD 64 | 6.89 GB | [:arrow_right: Go to Download](./v0.46.0.md) | 2026-11-19 |
 | metax-addon-offline-package-v0.46.0-amd64.tar.gz | v0.46.0 | AMD 64 | 4.12 GB | [:arrow_right: Go to Download](./v0.46.0.md) | 2026-11-19 |
@@ -26,18 +33,18 @@ You can choose and download the one you need.
 | gpu-addon-offline-package-v0.45.0-amd64.tar.gz | v0.45.0 | AMD 64 | 30.01 GB | [:arrow_right: Go to Download](./v0.45.0.md) | 2026-10-29 |
 | standard-addon-offline-package-v0.45.0-arm64.tar.gz | v0.45.0 | <font color="green">ARM 64</font> | 28.02 GB | [:arrow_right: Go to Download](./v0.45.0.md) | 2026-10-29 |
 | standard-addon-offline-package-v0.45.0-amd64.tar.gz | v0.45.0 | AMD 64 | 39.06 GB | [:arrow_right: Go to Download](./v0.45.0.md) | 2026-10-29 |
-| jenkins-addon-offline-package-v0.44.0-arm64.tar.gz | v0.44.0 | <font color="green">ARM 64</font> | 6.53 GB | [:arrow_right: Go to Download](./v0.44.0.md) | 2026-09-16 |
-| jenkins-addon-offline-package-v0.44.0-amd64.tar.gz | v0.44.0 | AMD 64 | 6.89 GB | [:arrow_right: Go to Download](./v0.44.0.md) | 2026-09-16 |
-| metax-addon-offline-package-v0.44.0-amd64.tar.gz | v0.44.0 | AMD 64 | 4.12 GB | [:arrow_right: Go to Download](./v0.44.0.md) | 2026-09-16 |
-| gpu-addon-offline-package-v0.44.0-arm64.tar.gz | v0.44.0 | <font color="green">ARM 64</font> | 13.06 GB | [:arrow_right: Go to Download](./v0.44.0.md) | 2026-09-16 |
-| gpu-addon-offline-package-v0.44.0-amd64.tar.gz | v0.44.0 | AMD 64 | 22.47 GB | [:arrow_right: Go to Download](./v0.44.0.md) | 2026-09-16 |
-| standard-addon-offline-package-v0.44.0-arm64.tar.gz | v0.44.0 | <font color="green">ARM 64</font> | 22.75 GB | [:arrow_right: Go to Download](./v0.44.0.md) | 2026-09-16 |
-| standard-addon-offline-package-v0.44.0-amd64.tar.gz | v0.44.0 | AMD 64 | 37.07 GB | [:arrow_right: Go to Download](./v0.44.0.md) | 2026-09-16 |
 
 ??? note "Click to view historical releases"
 
     | Filename | Version | Architecture | Size | Download | Date |
     | -------- | ------- | ------------ | ---- | -------- | ---- |
+    | jenkins-addon-offline-package-v0.44.0-arm64.tar.gz | v0.44.0 | <font color="green">ARM 64</font> | 6.53 GB | [:arrow_right: Go to Download](./v0.44.0.md) | 2026-09-16 |
+    | jenkins-addon-offline-package-v0.44.0-amd64.tar.gz | v0.44.0 | AMD 64 | 6.89 GB | [:arrow_right: Go to Download](./v0.44.0.md) | 2026-09-16 |
+    | metax-addon-offline-package-v0.44.0-amd64.tar.gz | v0.44.0 | AMD 64 | 4.12 GB | [:arrow_right: Go to Download](./v0.44.0.md) | 2026-09-16 |
+    | gpu-addon-offline-package-v0.44.0-arm64.tar.gz | v0.44.0 | <font color="green">ARM 64</font> | 13.06 GB | [:arrow_right: Go to Download](./v0.44.0.md) | 2026-09-16 |
+    | gpu-addon-offline-package-v0.44.0-amd64.tar.gz | v0.44.0 | AMD 64 | 22.47 GB | [:arrow_right: Go to Download](./v0.44.0.md) | 2026-09-16 |
+    | standard-addon-offline-package-v0.44.0-arm64.tar.gz | v0.44.0 | <font color="green">ARM 64</font> | 22.75 GB | [:arrow_right: Go to Download](./v0.44.0.md) | 2026-09-16 |
+    | standard-addon-offline-package-v0.44.0-amd64.tar.gz | v0.44.0 | AMD 64 | 37.07 GB | [:arrow_right: Go to Download](./v0.44.0.md) | 2026-09-16 |
     | metax-addon-offline-package-v0.43.0-amd64.tar.gz | v0.43.0 | AMD 64 | 4.12 GB | [:arrow_right: Go to Download](./v0.43.0.md) | 2026-08-17 |
     | gpu-addon-offline-package-v0.43.0-arm64.tar.gz | v0.43.0 | <font color="green">ARM 64</font> | 13.06 GB | [:arrow_right: Go to Download](./v0.43.0.md) | 2026-08-17 |
     | gpu-addon-offline-package-v0.43.0-amd64.tar.gz | v0.43.0 | AMD 64 | 22.47 GB | [:arrow_right: Go to Download](./v0.43.0.md) | 2026-08-17 |
