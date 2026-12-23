@@ -1,7 +1,7 @@
 ---
 date: 2023-07-07
 hide:
-  - navigation
+  - toc
 ---
 
 # DCE 商业版 v0.9.0
