@@ -81,7 +81,7 @@ d.run Token 工厂效能平台包含以下模块，按需即插即用满足各�
 | 大模型服务平台 | 提供从模型部署到运维管理的全生命周期服务，帮助企业和开发者高效地接入和使用各类大模型能力 | [v0.17.1](../../hydra/intro/release-notes.md#v0171) |
 | AI 应用 | 构造智能应用 | [v0.5.0](../../tf/dak/index.md) |
 | InferX | 推理加速管理 | [v0.4.0](../../inferx/index.md) |
-| 算力云 | 运营算力的平台 | [v0.17.0](../../tf/zestu/index.md) |
+| 算力管理平台 | 运营算力的平台 | [v0.17.0](../../tf/zestu/index.md) |
 | 容器管理 | 管理集群、节点、工作负载、Helm 应用、CRD、命名空间等 K8s 核心功能 | [v0.49.0](../../kpanda/intro/release-notes.md#v0490) |
 | 设备管理 | 面向智算中心打造的 Kubernetes 云原生基础设施管理组件，能够统一管理主机、交换机等硬件资源 | [v0.6.0](../../topohub/intro/release-notes.md#v060) |
 | 镜像仓库 | 用于存储 K8s、DevOps 和容器应用开发的镜像 | [v0.26.0](../../kangaroo/intro/release-notes.md#v0260) |
