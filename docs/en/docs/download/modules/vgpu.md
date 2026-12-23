@@ -1,7 +1,7 @@
 ---
 MTPE: windsonsea
 hide:
-  - navigation
+  - toc
 ---
 
 # AI & Video Acceleration Card Driver Downloads
