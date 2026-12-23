@@ -38,17 +38,6 @@ This product is suitable for delivering stable and efficient AI services to all 
 
 ## Download DaoCloud Enterprise
 
-### Download DCE Community
-
-This version is dedicated to the community and is available for free trial. See [legacy versions](./free/dce5-installer-history.md).
-
-| Latest Package | Version | Download | Date |
-| -------- | ---- | --- | ------- |
-| offline-community-v1.47.0-arm64.tar | v1.47.0 | [:arrow_right: Go to Download](./free/dce5-installer-v1.47.0.md) | 2026-12-08 |
-| offline-community-v1.47.0-amd64.tar | v1.47.0 | [:arrow_right: Go to Download](./free/dce5-installer-v1.47.0.md) | 2026-12-08 |
-
-### Download DCE Enterprise
-
 This version is suitable for private cloud, hybrid cloud, multicloud, microservices and other scenarios, providing a variety of customizable cloud native modules. See [legacy versions](./business/dce5-installer-history.md).
 
 | Latest Package | Version | Download | Date |
@@ -112,54 +101,5 @@ The numerous modules can be downloaded separately to upgrade each module on dema
 
     - After upgrading the module, you may need to [re-import the license and activate it](../dce/license0.md).
     - If you have any questions, [provide feedback](https://github.com/DaoCloud/DaoCloud-docs/issues).
-    - Welcome to scan the QR code to communicate with developers:
-
-    ![WeCom Group for DCE Community](https://docs.daocloud.io/daocloud-docs-images/docs/images/assist.png)
-
-## Download Documentation
-
-This section provides the offline documentation PDFs of each module for viewing and download. Click a module name to view or download it.
-
-| Section | View or Download | File Size | Updated Date | Notes |
-| --- | ---- | ---- | ------ | ---- |
-| Explore and Install | [d.run Token Factory Overview](https://harbor-test2.cn-sh2.ufileos.com/docs/download/tf.pdf) | 1.4 MB | 2026-10-28 | Overview of d.run Token Factory |
-| | [d.run AI OS Overview](https://harbor-test2.cn-sh2.ufileos.com/docs/download/drun.pdf) | 1.4 MB | 2026-10-28 | Overview of d.run AI OS |
-| | [DCE Product Overview](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/DCE5.0-intro.pdf) | 1.25 MB | 2026-10-28 | General introduction to DCE |
-| | [DCE Enterprise Installation Guide](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/dce5.0-install.pdf) | 5.8 MB | 2026-10-28 | Installs 15 modules |
-| | [DCE Community Installation Guide](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/dce5-community.pdf) | 1.89 MB | 2026-10-28 | Installs 3 basic modules |
-| Cloud Native AI | [LLM Studio](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/hydra.pdf) | 5.0 MB | 2025-11-24 | One-stop management of massive LLMs |
-| | [AI Lab](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/ai-lab.pdf) | 11.33 MB | 2025-12-31 | AI computing and development |
-| | [AI Apps](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/dak.pdf) | 4.73 MB | 2026-10-28 | Create and use AI apps |
-| | [ClawOS](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/ClawOS.pdf) | 2.08 MB | 2025-12-31 | Agent runtime and governance |
-| | [Compute Cloud](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/zestu.pdf) | 4.09 MB | 2026-10-28 | Customizable compute marketplace |
-| Cloud Native Infra | [Workbench](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/amamba.pdf) | 23.11 MB | 2026-10-28 | App development and delivery |
-| | [Container Management](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/kpanda.pdf) | 32.7 MB | 2026-10-28 | Containerized orchestration of clusters, nodes, and pods |
-| | [MultiCloud Management](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/kairship.pdf) | 9.4 MB | 2026-10-28 | Public, private, and hybrid clouds |
-| | [Container Registry](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/kangaroo.pdf) | 6.22 MB | 2026-10-28 | Image packaging and delivery |
-| | [App Store](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/helm.pdf) | 2.88 MB | 2026-10-28 | Distribute apps with Helm |
-| | [Cloud Native Network](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/network.pdf) | 41.52 MB | 2026-10-28 | Intelligent network management |
-| | [Cloud Native Storage](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/storage.pdf) | 13.9 MB | 2026-10-28 | High-speed storage services |
-| | [Virtual Machine](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/virtnest.pdf) | 7.74 MB | 2026-10-28 | Containerized virtual machines |
-| | [Microservice Engine](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/skoala.pdf) | 45.56 MB | 2026-10-28 | Microservice governance and gateway |
-| | [Service Mesh](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/mspider.pdf) | 49.69 MB | 2026-10-28 | Non-intrusive traffic governance |
-| | [Data Service Middleware](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/mcamel.pdf) | 46.22 MB | 2026-10-28 | Mainstream middleware |
-| | [Cloud Edge Collaboration](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/kant.pdf) | 6.91 MB | 2026-10-28 | Extending cloud native to edge devices |
-| | [Device Management](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/topohub.pdf) | 824.89 KB | 2026-10-28 | Manage servers and switches |
-| Operations | [Cockpit](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/crane.pdf) | 1.76 MB | 2025-11-24 | Token dashboards |
-| | [Billing Center](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/leopard.pdf) | 1.76 MB | 2025-11-24 | Token bills |
-| OAM | [Insight](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/insight.pdf) | 15.69 MB | 2026-10-28 | Dynamic observability of logs, traces, and metrics |
-| | [Global Management](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/ghippo.pdf) | 13.98 MB | 2026-10-28 | Roles, permissions, and global settings |
-| All Modules | **[Docx for all above modules](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/docx.zip)** | 435.71 MB | 2026-10-28 | Includes all Docx files corresponding to the above PDFs |
-| | **[PDF for all above modules](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/pdf.zip)** | 320.72 MB | 2026-10-28 | Collection of all the above PDFs |
-| Complete Products | [DCE Product Manual](https://harbor-test2.cn-sh2.ufileos.com/docs/download/dce.docx) | 296.1 MB | 2026-10-28 | Docx compilation of 14 DCE modules, 1,826 pages |
-| | [d.run AI OS Product Manual](https://harbor-test2.cn-sh2.ufileos.com/docs/download/drun.docx) | 227.8 MB | 2026-10-28 | Docx compilation of all d.run AI modules, 2,927 pages |
-| | [d.run Token Factory Product Manual](https://harbor-test2.cn-sh2.ufileos.com/docs/download/tf.docx) | 356.8 MB | 2026-10-28 | Docx compilation of all Token Factory modules, 1,994 pages |
-
-!!! tip
-
-    While viewing PDFs, you can use **bookmarks** and **table of contents** to quickly browse and navigate to specific sections.
-
-    ![Bookmarks and Table of Contents](./images/bookmark-toc.png)
 
 [Installation Guide](../install/index.md){ .md-button .md-button--primary }
-[Free Trial](../dce/license0.md){ .md-button .md-button--primary }

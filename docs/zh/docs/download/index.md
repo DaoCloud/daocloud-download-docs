@@ -33,17 +33,6 @@
 
 ## 下载 DaoCloud Enterprise
 
-### 下载 DCE 社区版
-
-此版本面向社区，欢迎免费体验。[查看历史版本](./free/dce5-installer-history.md)。
-
-| 最新离线包 | 版本 | 下载 | 更新日期 |
-| -------- | ---- | --- | ------- |
-| offline-community-v1.47.0-arm64.tar | v1.47.0 | [:arrow_right: 下载页](./free/dce5-installer-v1.47.0.md) | 2026-12-08 |
-| offline-community-v1.47.0-amd64.tar | v1.47.0 | [:arrow_right: 下载页](./free/dce5-installer-v1.47.0.md) | 2026-12-08 |
-
-### 下载 DCE 商业版
-
 此版本适合搭建私有云、混合云、多云、微服务等场景，可以定制丰富多样的云原生模块。[查看历史版本](./business/dce5-installer-history.md)。
 
 | 最新离线包 | 版本 | 下载 | 更新日期 |
@@ -107,9 +96,6 @@
 
     - 升级子模块之后，可能需要[重新灌入 License 并激活](../dce/license0.md)。
     - 若有任何疑问，请[提出反馈](https://github.com/DaoCloud/DaoCloud-docs/issues)。
-    - 欢迎扫描二维码，与开发者畅快交流：
-
-    ![社区版交流群](https://docs.daocloud.io/daocloud-docs-images/docs/images/assist.png)
 
 ## 下载产品文档
 
@@ -120,13 +106,12 @@
 | 探索和安装 | [d.run Token 工厂彩页简介](https://harbor-test2.cn-sh2.ufileos.com/docs/download/tf.pdf) | 1.4 MB | 2026-10-28 | Token 工厂简介 |
 | | [d.run AI 操作系统彩页简介](https://harbor-test2.cn-sh2.ufileos.com/docs/download/drun.pdf) | 1.4 MB | 2026-10-28 | d.run AI 操作系统简介 |
 | | [DCE 产品简介及架构](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/DCE5.0-intro.pdf) | 1.25 MB | 2026-10-28 | DCE 总体产品简介 |
-| | [DCE 商业版安装手册](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/dce5.0-install.pdf) | 5.8 MB | 2026-10-28 | 安装 15 个模块 |
-| | [DCE 社区版安装手册](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/dce5-community.pdf) | 1.89 MB | 2026-10-28 | 安装 3 个基础模块 |
-| 云原生 AI | [大模型服务平台](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/hydra.pdf) | 5.0 MB | 2025-11-24 | 一站式管理海量大模型 |
+| | [DCE 安装手册](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/dce5.0-install.pdf) | 5.8 MB | 2026-10-28 | 安装 15 个模块 |
+| 云原生 AI | 大模型服务平台 | 5.0 MB | 2025-11-24 | 一站式管理海量大模型 |
 | | [AI Lab](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/ai-lab.pdf) | 11.33 MB | 2025-12-31 | AI 算力和开发 |
 | | [AI 应用](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/dak.pdf) | 4.73 MB | 2026-10-28 | 创建和使用 AI 应用 |
 | | [ClawOS](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/ClawOS.pdf) | 2.08 MB | 2025-12-31 | Agent 运行和治理 |
-| | [算力云](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/zestu.pdf) | 4.09 MB | 2026-10-28 | 可定制的算力运营市场 |
+| | 算力管理平台 | 4.09 MB | 2026-10-28 | 可定制的私有化算力运营 |
 | 云原生底座 | [应用工作台](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/amamba.pdf) | 23.11 MB | 2026-10-28 | 应用开发和交付 |
 | | [容器管理](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/kpanda.pdf) | 32.7 MB | 2026-10-28 | 容器化编排集群、节点、Pod |
 | | [多云编排](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/kairship.pdf) | 9.4 MB | 2026-10-28 | 公有云、私有云、混合云 |
@@ -141,18 +126,8 @@
 | | [云边协同](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/kant.pdf) | 6.91 MB | 2026-10-28 | 云原生延伸至边缘设备 |
 | | [设备管理](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/topohub.pdf) | 824.89 KB | 2026-10-28 | 管理服务器、交换机等设备 |
 | 运营管理 | [驾驶舱](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/crane.pdf) | 1.76 MB | 2025-11-24 | Token 运营大屏 |
-| | [费用中心](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/leopard.pdf) | 1.76 MB | 2025-11-24 | 统计 Token 消耗量和账单 |
+| | 费用中心 | 1.76 MB | 2025-11-24 | 统计 Token 消耗量和账单 |
 | 运维管理 | [可观测性](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/insight.pdf) | 15.69 MB | 2026-10-28 | 日志/链路/指标动态观测 |
 | | [全局管理](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/ghippo.pdf) | 13.98 MB | 2026-10-28 | 角色权限和全局设置 |
-| 三个完整产品 | [DCE 产品说明书](https://harbor-test2.cn-sh2.ufileos.com/docs/download/dce.docx) | 296.1 MB | 2026-10-28 | DCE 14 个模块的 Docx 合本，1826 页 |
-| | [d.run AI 操作系统产品说明书](https://harbor-test2.cn-sh2.ufileos.com/docs/download/drun.docx) | 227.8 MB | 2026-10-28 | d.run AI 所有模块的 Docx 合本，2927 页 |
-| | [d.run Token 工厂产品说明书](https://harbor-test2.cn-sh2.ufileos.com/docs/download/tf.docx) | 356.8 MB | 2026-10-28 | Token 工厂所有模块的 Docx 合本，1994 页 |
-
-!!! tip
-
-    查阅 PDF 时，可借助 **书签** 和 **目录** 快速浏览并导航到对应章节。
-
-    ![书签和目录](./images/bookmark-toc.png)
 
 [安装教程](../install/index.md){ .md-button .md-button--primary }
-[申请社区免费体验](../dce/license0.md){ .md-button .md-button--primary }
