@@ -2,14 +2,14 @@
 MTPE: windsonsea
 date: 2026-09-14
 hide:
-  - toc
+  - navigation
 ---
 
 # DCE Community with Installer v0.44.0
 
 This page provides downloads for the offline installation package and verification files for DCE Community.
 
-[Return to Download Guide](../index.md){ .md-button } [More Version History](./dce5-installer-history.md){ .md-button }
+[Return to Download Guide](../index.md#download-dce-community){ .md-button } [More Version History](./dce5-installer-history.md){ .md-button }
 
 ## Download
 

@@ -2,7 +2,7 @@
 MTPE: windsonsea
 date: 2022-11-21
 hide:
-  - toc
+  - navigation
 ---
 
 # DCE Community with Installer v0.3.29

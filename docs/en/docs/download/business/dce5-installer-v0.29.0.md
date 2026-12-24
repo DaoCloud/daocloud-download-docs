@@ -2,7 +2,7 @@
 MTPE: windsonsea
 date: 2025-05-22
 hide:
-  - toc
+  - navigation
 ---
 
 # DCE Enterprise with Installer v0.29.0
