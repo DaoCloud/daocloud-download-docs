@@ -4,9 +4,9 @@ hide:
   - navigation
 ---
 
-# DCE 商业版 v0.3.28
+# DCE v0.3.28
 
-本页可下载 DCE 商业版的离线安装包。
+本页可下载 DCE 的离线安装包。
 
 [返回下载导览页](../index.md#_2){ .md-button } [更多历史版本](./dce5-installer-history.md){ .md-button }
 
@@ -38,13 +38,13 @@ offline-v0.3.28.tar: OK
 tar -zxvf offline-v0.3.28.tar
 ```
 
-然后参阅[安装 DCE 商业版](../../install/index.md#_3)进行安装。
+然后参阅[安装 DCE](../../install/index.md#_3)进行安装。
 如果是初次安装，请联系我们授权：电邮 info@daocloud.io 或致电 400 002 6898。
 如果有任何许可密钥相关的问题，请联系 DaoCloud 交付团队。
 
 ## 模块
 
-DCE 商业版包含以下模块，按需即插即用满足各类应用场景：
+DCE 包含以下模块，按需即插即用满足各类应用场景：
 
 | 模块 | 介绍 | 最新动态 |
 | ---- | --- | ------ |
