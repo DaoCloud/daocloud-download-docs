@@ -5,9 +5,9 @@ hide:
   - navigation
 ---
 
-# DCE Enterprise with Installer v0.46.0
+# DCE with Installer v0.46.0
 
-This page provides offline installation packages and checksum files for DCE Enterprise edition.
+This page provides offline installation packages and checksum files for DCE.
 
 [Return to Download Index](../index.md#download-dce-enterprise){ .md-button } [More Historical Versions](./dce5-installer-history.md){ .md-button }
 
@@ -70,12 +70,12 @@ After verifying the offline package:
     tar -zxvf offline-v0.46.0-arm64.tar
     ```
 
-- See [Enterprise Installation Guide](../../install/commercial/start-install.md)
+- See [DCE Installation Guide](../../install/commercial/start-install.md)
 - Contact: info@daocloud.io or 400 002 6898
 
 ## Modules
 
-DCE Enterprise includes the following modules, which can be used on-demand to meet various application scenarios:
+DCE includes the following modules, which can be used on-demand to meet various application scenarios:
 
 | Modules | Description | Versions |
 | ------- | ----------- | -------- |
