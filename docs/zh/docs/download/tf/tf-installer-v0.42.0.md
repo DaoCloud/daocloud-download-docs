@@ -1,7 +1,7 @@
 ---
 date: 2026-07-07
 hide:
-  - toc
+  - navigation
 ---
 
 # d.run Token 工厂效能平台 v0.42.0

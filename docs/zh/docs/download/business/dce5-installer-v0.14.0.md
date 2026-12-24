@@ -1,7 +1,7 @@
 ---
 date: 2024-01-09
 hide:
-  - toc
+  - navigation
 ---
 
 # DCE 商业版 v0.14.0

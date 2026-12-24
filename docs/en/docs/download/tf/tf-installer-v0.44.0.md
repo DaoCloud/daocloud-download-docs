@@ -2,7 +2,7 @@
 MTPE: windsonsea
 date: 2026-09-14
 hide:
-  - toc
+  - navigation
 ---
 
 # d.run Token Factory v0.44.0

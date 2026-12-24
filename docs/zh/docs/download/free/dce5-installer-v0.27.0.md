@@ -1,7 +1,7 @@
 ---
 date: 2025-03-12
 hide:
-  - toc
+  - navigation
 ---
 
 # DCE 社区版 v0.27.0

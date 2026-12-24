@@ -1,7 +1,7 @@
 ---
 date: 2026-11-12
 hide:
-  - toc
+  - navigation
 ---
 
 # d.run AI 操作系统 v0.46.0

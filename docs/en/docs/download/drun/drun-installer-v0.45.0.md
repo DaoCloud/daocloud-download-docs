@@ -2,7 +2,7 @@
 MTPE: windsonsea
 date: 2026-10-14
 hide:
-  - toc
+  - navigation
 ---
 
 # d.run AI OS v0.45.0
