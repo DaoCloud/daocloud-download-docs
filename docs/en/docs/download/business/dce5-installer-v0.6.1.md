@@ -71,7 +71,7 @@ After the offline package has been successfully verifyd,
      tar -zxvf offline-v0.6.1-arm64.tar
      ```
 
-- For installation, refer to [DCE DCE Installation Process](../../install/commercial/start-install.md)
+- For installation, refer to [DCE Installation Process](../../install/commercial/start-install.md)
 - After successful installation, please contact us for authorization: email info@daocloud.io or call 400 002 6898
 
 ## Modules

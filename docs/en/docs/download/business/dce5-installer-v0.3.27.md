@@ -35,7 +35,7 @@ offline-v0.3.27.tar: OK
 
 ## Installation
 
-After the offline package has been successfully verifyd, refer to [DCE DCE Installation Process](../../install/commercial/start-install.md) to install.
+After the offline package has been successfully verifyd, refer to [DCE Installation Process](../../install/commercial/start-install.md) to install.
 
 After successful installation, please contact us for authorization: email info@daocloud.io or call 400 002 6898.
 
