@@ -87,7 +87,6 @@ DCE 包含以下模块，按需即插即用满足各类应用场景：
 | 服务网格 | 基于 Istio 开源技术构建的面向云原生应用的下一代服务网格 | [v0.35.0](../../mspider/intro/release-notes.md#v0350) |
 | 中间件 Elasticsearch | 目前首选的全文搜索引擎 | [v0.24.1](../../middleware/elasticsearch/release-notes.md#v0241) |
 | 中间件 Kafka | 基于开源软件 Kafka 提供的分布式消息队列服务 | [v0.24.0](../../middleware/kafka/release-notes.md#v0240) |
-| 中间件 MinIO | 一款非常热门的轻量、开源对象存储方案 | [v0.21.1](../../middleware/minio/release-notes.md#v0211) |
 | 中间件 MySQL | 应用最广泛的开源关系数据库 | [v0.26.1](../../middleware/mysql/release-notes.md#v0261) |
 | 中间件 RabbitMQ | 实现了高级消息队列协议 (AMQP) 的开源消息代理软件 | [v0.27.1](../../middleware/rabbitmq/release-notes.md#v0271) |
 | 中间件 Redis | 一款内存数据库缓存服务 | [v0.27.1](../../middleware/redis/release-notes.md#v0271) |

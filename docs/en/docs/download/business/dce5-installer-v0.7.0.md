@@ -90,7 +90,6 @@ The DCE includes the following modules, which are plug-and-play to meet various 
 | Service Mesh | A next-generation service mesh for cloud native applications based on Istio open source technology | [v0.15.1](../../mspider/intro/release-notes.md#v0150) |
 | Middleware Elasticsearch | A popular full-text search engine | [v0.7.2](../../middleware/elasticsearch/release-notes.md#v072) |
 | Middleware Kafka | Distributed message queue service based on the open source software Kafka | [v0.5.2](../../middleware/kafka/release-notes.md#v051) |
-| Middleware MinIO | A very popular lightweight, open source object storage solution | [v0.5.2](../../middleware/minio/release-notes.md#v051) |
 | Middleware MySQL | The most widely used open source relational database | [v0.8.2](../../middleware/mysql/release-notes.md#v082) |
 | Middleware RabbitMQ | Open source message broker software implementing the Advanced Message Queuing Protocol (AMQP) | [v0.10.2](../../middleware/rabbitmq/release-notes.md#v0101) |
 | Middleware Redis | An in-memory database caching service | [v0.7.2](../../middleware/redis/release-notes.md#v071) |

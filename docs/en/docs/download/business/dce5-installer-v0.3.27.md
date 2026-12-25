@@ -53,7 +53,7 @@ The DCE includes the following modules, which are plug-and-play to meet various 
 | Multicloud Management | Centralized management of application orchestration of multicloud, hybrid cloud, and cross-cloud resources, with multicloud disaster recovery and fault recovery capabilities | [v0.3.0](../../kairship/intro/release-notes.md#v030) |
 | Microservice Engine | Provides governance capabilities such as registration discovery, service governance, configuration management, and microservice gateway | [Release Notes](../../skoala/intro/release-notes.md) |
 | Service Mesh | A next-generation service mesh for cloud native applications based on Istio open source technology | [v0.10.0](../../mspider/intro/release-notes.md#v0111) |
-| Middleware | Contains selected middleware such as RabbitMQ, Kafka, Elasticsearch, MySQL, Redis, MinIO, etc. | [Release Notes](../../middleware/index.md) |
+| Middleware | Contains selected middleware such as RabbitMQ, Kafka, Elasticsearch, MySQL, Redis, etc. | [Release Notes](../../middleware/index.md) |
 | Container Registry | Images for storing K8s, DevOps, and container application development | [Release Notes](../../kangaroo/intro/release-notes.md) |
 | Networking | Support multiple CNI combinations for different Linux kernels | [Release Notes](../../network/intro/release-notes.md) |
 | Storage | Provide unified data storage services, support files, objects, blocks, and local storage, and easily access storage vendor solutions | [Release Notes](../../storage/hwameistor/release-notes.md) |

@@ -89,7 +89,6 @@ DCE includes the following modules, which can be used on-demand to meet various 
 | Device Management | A Kubernetes cloud-native infrastructure management component built for intelligent computing centers, enabling unified management of hardware resources such as hosts and switches. | [v0.5.0](../../topohub/intro/release-notes.md#v050) |
 | Middleware Elasticsearch | Currently the preferred full-text search engine. | [v0.25.2](../../middleware/elasticsearch/release-notes.md#v0252) |
 | Middleware Kafka | Distributed message queue service based on the open-source software Kafka. | [v0.26.0](../../middleware/kafka/release-notes.md#v0260) |
-| Middleware MinIO | A lightweight, open-source object storage solution that is very popular. | [v0.22.0](../../middleware/minio/release-notes.md#v0220) |
 | Middleware MySQL | The most widely used open-source relational database. | [v0.27.1](../../middleware/mysql/release-notes.md#v0271) |
 | Middleware RabbitMQ | Open-source message broker software that implements the Advanced Message Queuing Protocol (AMQP). | [v0.28.0](../../middleware/rabbitmq/release-notes.md#v0280) |
 | Middleware Redis | An in-memory database caching service. | [v0.28.0](../../middleware/redis/release-notes.md#v0280) |
