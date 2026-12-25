@@ -26,7 +26,6 @@ nav:
               - Middleware:
                   - Elasticsearch: download/modules/middleware/elasticsearch.md
                   - Kafka: download/modules/middleware/kafka.md
-                  - MinIO: download/modules/middleware/minio.md
                   - MongoDB: download/modules/middleware/mongodb.md
                   - MySQL: download/modules/middleware/mysql.md
                   - PostgreSQL: download/modules/middleware/postgresql.md

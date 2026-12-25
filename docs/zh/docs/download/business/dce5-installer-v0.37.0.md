@@ -89,7 +89,6 @@ hide:
 | 设备管理 | 面向智算中心打造的 Kubernetes 云原生基础设施管理组件，能够统一管理主机、交换机等硬件资源 | [v0.6.0](../../mspider/intro/release-notes.md#v060) |
 | 中间件 Elasticsearch | 目前首选的全文搜索引擎 | [v0.26.1](../../middleware/elasticsearch/release-notes.md#v0261) |
 | 中间件 Kafka | 基于开源软件 Kafka 提供的分布式消息队列服务 | [v0.28.0](../../middleware/kafka/release-notes.md#v0280) |
-| 中间件 MinIO | 一款非常热门的轻量、开源对象存储方案 | [v0.23.1](../../middleware/minio/release-notes.md#v0231) |
 | 中间件 MySQL | 应用最广泛的开源关系数据库 | [v0.28.1](../../middleware/mysql/release-notes.md#v0281) |
 | 中间件 RabbitMQ | 实现了高级消息队列协议 (AMQP) 的开源消息代理软件 | [v0.29.0](../../middleware/rabbitmq/release-notes.md#v0290) |
 | 中间件 Redis | 一款内存数据库缓存服务 | [v0.29.1](../../middleware/redis/release-notes.md#v0291) |

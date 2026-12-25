@@ -90,13 +90,11 @@ DCE includes the following modules, which can be used on demand to meet various 
 | Service Mesh | The next-generation service mesh for cloud native applications based on open-source technology Istio. | [v0.16.2](../../mspider/intro/release-notes.md#v0162) |
 | Middleware Elasticsearch | Currently the preferred full-text search engine. | [v0.8.0](../../middleware/elasticsearch/release-notes.md#v080) |
 | Middleware Kafka | Distributed message queue service based on the open-source software Kafka. | [v0.6.0](../../middleware/kafka/release-notes.md#v0100) |
-| Middleware MinIO | A lightweight, open-source object storage solution that is very popular. | [v0.6.0](../../middleware/minio/release-notes.md#v0100) |
 | Middleware MySQL | The most widely used open-source relational database. | [v0.9.0](../../middleware/mysql/release-notes.md#v090) |
 | Middleware RabbitMQ | Open-source message broker software that implements the Advanced Message Queuing Protocol (AMQP). | [v0.11.0](../../middleware/rabbitmq/release-notes.md#v0110) |
 | Middleware Redis | An in-memory database caching service. | [v0.8.0](../../middleware/redis/release-notes.md#v080) |
 | Middleware: Elasticsearch | Currently the preferred full-text search engine. | [v0.8.0](../../middleware/elasticsearch/release-notes.md#v080) |
 | Middleware: Kafka | Distributed message queue service based on open-source software Kafka. | [v0.6.0](../../middleware/kafka/release-notes.md#v0100) |
-| Middleware: MinIO | A very popular lightweight, open-source object storage solution. | [v0.6.0](../../middleware/minio/release-notes.md#v0100) |
 | Middleware: MySQL | The most widely used open-source relational database. | [v0.9.0](../../middleware/mysql/release-notes.md#v090) |
 | Middleware: RabbitMQ| Open-source message broker software that implements the Advanced Message Queuing Protocol (AMQP). | [v0.11.0](../../middleware/rabbitmq/release-notes.md#v0110) |
 | Middleware: Redis | An in-memory database caching service. | [v0.8.0](../../middleware/redis/release-notes.md#v080) |

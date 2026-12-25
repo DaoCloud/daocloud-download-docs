@@ -81,7 +81,6 @@ The numerous modules can be downloaded separately to upgrade each module on dema
 | | Service Mesh | 1.05 GB | [:arrow_right: Go to Download](./modules/mspider.md) | 2026-11-30 |
 | Middleware | Elasticsearch | 1.95 GB | [:arrow_right: Go to Download](./modules/middleware/elasticsearch.md) | 2025-12-16 |
 | | Kafka | 1.29 GB | [:arrow_right: Go to Download](./modules/middleware/kafka.md) | 2025-12-16 |
-| | MinIO | 180.98 MB | [:arrow_right: Go to Download](./modules/middleware/minio.md) | 2025-12-16 |
 | | MongoDB | 383.35 MB | [:arrow_right: Go to Download](./modules/middleware/mongodb.md) | 2025-12-16 |
 | | MySQL | 1.83 GB | [:arrow_right: Go to Download](./modules/middleware/mysql.md) | 2025-12-16 |
 | | PostgreSQL | 974.28 MB | [:arrow_right: Go to Download](./modules/middleware/postgresql.md) | 2025-12-16 |

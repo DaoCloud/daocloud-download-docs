@@ -49,7 +49,7 @@ DCE 包含以下模块，按需即插即用满足各类应用场景：
 | 多云编排 | 集中管理多云、混合云、跨云资源的应用编排，具备多云灾备、故障恢复等能力 | [v0.3.0](../../kairship/intro/release-notes.md#v030) |
 | 微服务引擎 | 提供注册发现、服务治理、配置管理、微服务网关等治理能力 | [发布说明](../../skoala/intro/release-notes.md) |
 | 服务网格 | 基于 Istio 开源技术构建的面向云原生应用的下一代服务网格 | [v0.10.0](../../mspider/intro/release-notes.md#v0111) |
-| 中间件 | 包含 RabbitMQ、Kafka、Elasticsearch、MySQL、Redis、MinIO 等精选中间件 | [发布说明](../../middleware/elasticsearch/release-notes.md) |
+| 中间件 | 包含 RabbitMQ、Kafka、Elasticsearch、MySQL、Redis 等精选中间件 | [发布说明](../../middleware/elasticsearch/release-notes.md) |
 | 镜像仓库 | 用于存储 K8s、DevOps 和容器应用开发的镜像 | [发布说明](../../kangaroo/intro/release-notes.md) |
 | 网络 | 针对不同的 Linux 内核，支持多种 CNI 组合方案 | [发布说明](../../network/intro/release-notes.md) |
 | 存储 | 提供统一数据存储服务，支持文件、对象、块、本地存储，轻松接入存储厂商方案 | [发布说明](../../storage/hwameistor/release-notes.md) |
