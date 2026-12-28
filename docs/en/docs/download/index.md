@@ -20,7 +20,7 @@ Currently, only offline packages are provided in the download center. For online
 
 ## Download d.run Token Factory
 
-This product is suitable for producing efficient and profitable token factory. See [legacy versions](./tf/index.md).
+This product is suitable for producing efficient token factory. See [legacy versions](./tf/index.md).
 
 | Latest Package | Version | Download | Date |
 | ----- | ----- | ---- | --------- |
