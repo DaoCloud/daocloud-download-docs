@@ -9,7 +9,7 @@ hide:
 
 This page provides offline installation packages and checksum files for DCE.
 
-[Return to Download Index](../index.md#download-dce-enterprise){ .md-button } [更多历史版本](./dce5-installer-history.md){ .md-button }
+[Return to Download Index](../index.md#download-dce-enterprise){ .md-button } [More Legacy Versions](./dce5-installer-history.md){ .md-button }
 
 ## Download
 

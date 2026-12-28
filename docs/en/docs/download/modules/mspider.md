@@ -20,7 +20,7 @@ On this page, you can download offline packages for different versions of the se
 | [v0.40.0](../../mspider/intro/release-notes.md) | <font color="green">ARM 64</font> | 1.13 GB | [:arrow_down: mspider_v0.40.0_arm64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mspider_v0.40.0_arm64.tar) | [:arrow_down: mspider_v0.40.0_arm64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mspider_v0.40.0_arm64_checksum.sha512sum) | 2026-07-28 |
 | [v0.40.0](../../mspider/intro/release-notes.md) | AMD 64 | 1.19 GB | [:arrow_down: mspider_v0.40.0_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mspider_v0.40.0_amd64.tar) | [:arrow_down: mspider_v0.40.0_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mspider_v0.40.0_amd64_checksum.sha512sum) | 2026-07-28 |
 
-??? note "Click to view historical releases"
+??? note "Click to view legacy releases"
 
     | Version | Architecture | Size | Package | Checksum | Date |
     |----------|-------------|------|---------|----------|------|

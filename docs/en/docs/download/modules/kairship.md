@@ -17,7 +17,7 @@ This page provides offline packages for different versions of the Multicloud Man
 | [v0.22.0](../../kairship/intro/release-notes.md) | AMD 64 | 664.83 MB | [:arrow_down: kairship_v0.22.0_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/kairship_v0.22.0_amd64.tar) | [:arrow_down: kairship_v0.22.0_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/kairship_v0.22.0_amd64_checksum.sha512sum) | 2024-09-02 |
 | [v0.20.0](../../kairship/intro/release-notes.md) | AMD 64 | 663.57 MB | [:arrow_down: kairship_v0.20.0_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/kairship_v0.20.0_amd64.tar) | [:arrow_down: kairship_v0.20.0_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/kairship_v0.20.0_amd64_checksum.sha512sum) | 2024-06-28 |
 
-??? note "Click to view historical releases"
+??? note "Click to view legacy releases"
 
     | Version | Architecture | Size | Package | Checksum | Date |
     | ------- | ------------ | ---- | ------- | -------- | ---- |

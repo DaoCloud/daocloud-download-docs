@@ -9,7 +9,7 @@ hide:
 
 This page provides offline installation packages and checksum files for d.run Token Factory.
 
-[Return to Download Index](../index.md#download-drun-token-factory){ .md-button } [More Historical Versions](./index.md){ .md-button }
+[Return to Download Index](../index.md#download-drun-token-factory){ .md-button } [More Legacy Versions](./index.md){ .md-button }
 
 ## Download
 

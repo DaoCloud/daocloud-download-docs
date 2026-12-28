@@ -20,7 +20,7 @@ This page allows you to download offline packages for different versions of Elas
 | [v0.24.0](../../../middleware/elasticsearch/release-notes.md) | <font color=green>ARM 64</font> | 1.83 GB | [:arrow_down: elasticsearch_0.24.0_arm64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-elasticsearch_0.24.0_arm64.tar) | [:arrow_down: elasticsearch_0.24.0_arm64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-elasticsearch_0.24.0_arm64_checksum.sha512sum) | 2025-03-11 |
 | [v0.24.0](../../../middleware/elasticsearch/release-notes.md) | AMD 64 | 1.96 GB | [:arrow_down: elasticsearch_0.24.0_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-elasticsearch_0.24.0_amd64.tar) | [:arrow_down: elasticsearch_0.24.0_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-elasticsearch_0.24.0_amd64_checksum.sha512sum) | 2025-03-11 |
 
-??? note "Click to view historical releases"
+??? note "Click to view legacy releases"
 
     | Version | Architecture | Size | Package   | Checksum | Date |
     | ------ | ------------ | ----- | --------- | -------- | ---- |

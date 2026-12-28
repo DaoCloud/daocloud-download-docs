@@ -18,7 +18,7 @@ This page provides downloadable offline packages for various versions of Postgre
 | [v0.18.3](../../../middleware/postgresql/release-notes.md) | <font color=green>ARM 64</font> | 1.25 GB | [:arrow_down: postgresql_0.18.3_arm64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-postgresql_0.18.3_arm64.tar) | [:arrow_down: postgresql_0.18.3_arm64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-postgresql_0.18.3_arm64_checksum.sha512sum) | 2025-05-13 |
 | [v0.18.3](../../../middleware/postgresql/release-notes.md) | AMD 64 | 1.28 GB | [:arrow_down: postgresql_0.18.3_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-postgresql_0.18.3_amd64.tar) | [:arrow_down: postgresql_0.18.3_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-postgresql_0.18.3_amd64_checksum.sha512sum) | 2025-05-13 |
 
-??? note "Click to view historical releases"
+??? note "Click to view legacy releases"
 
     | Version | Architecture | Size | Package   | Checksum | Date |
     | ------ | ------------ | ----- | --------- | -------- | ---- |

@@ -24,7 +24,7 @@ This page lists all released DCE offline packages:
 | offline-v0.42.0-arm64.tar | v0.42.0 | <font color="green">ARM 64</font> | 31.52 GB | [:arrow_right: Go to Download](./dce5-installer-v0.42.0.md) | 2026-07-07 |
 | offline-v0.42.0-amd64.tar | v0.42.0 | AMD 64 | 35.57 GB | [:arrow_right: Go to Download](./dce5-installer-v0.42.0.md) | 2026-07-07 |
 
-??? note "Click to view historical versions"
+??? note "Click to view legacy versions"
 
     | Filename | Version | Architecture | Size | Download | Date |
     | -------- | ------- | ------------ | ---- | -------- | ---- |

@@ -20,7 +20,7 @@ On this page, you can download the offline packages of each version of the Insig
 | [v0.44.1](../../insight/intro/release-notes.md) | <font color="green">ARM 64</font> | 1.90 GB | [:arrow_down: insight_v0.44.1_arm64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/insight_v0.44.1_arm64.tar) | [:arrow_down: insight_v0.44.1_arm64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/insight_v0.44.1_arm64_checksum.sha512sum) | 2026-09-03 |
 | [v0.44.1](../../insight/intro/release-notes.md) | AMD 64 | 2.02 GB | [:arrow_down: insight_v0.44.1_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/insight_v0.44.1_amd64.tar) | [:arrow_down: insight_v0.44.1_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/insight_v0.44.1_amd64_checksum.sha512sum) | 2026-09-03 |
 
-??? note "Click to view historical releases"
+??? note "Click to view legacy releases"
 
     | Version | Architecture | Size | Package | Checksum | Date |
     | ------- | ------------ | ---- | ------- | -------- | ---- |

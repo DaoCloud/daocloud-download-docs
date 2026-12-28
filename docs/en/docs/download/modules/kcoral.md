@@ -18,7 +18,7 @@ This page provides offline packages for different versions of the Application Ba
 
 | [v0.11.0](../../kpanda/intro/release-notes.md) | AMD 64 | 85.06 MB | [:arrow_down: kcoral_v0.11.0_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/kcoral_v0.11.0_amd64.tar) | [:arrow_down: kcoral_v0.11.0_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/kcoral_v0.11.0_amd64_checksum.sha512sum) | 2024-06-07 |
 
-??? note "Click to view historical releases"
+??? note "Click to view legacy releases"
 
     | Version   | Architecture | Size | Package   | Checksum | Date |
     |-----------| ------------ | ---- | --------- | -------- | ---- |
