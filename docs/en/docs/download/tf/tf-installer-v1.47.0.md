@@ -80,13 +80,11 @@ d.run Token Factory includes the following modules, which can be used on-demand 
 | Modules | Description | Versions |
 | ------- | ----------- | -------- |
 | LLM Studio | Provides end-to-end lifecycle services from model deployment to operation and maintenance, helping enterprises and developers efficiently integrate and use various large model capabilities. | [v0.21.3](../../hydra/intro/release-notes.md#v0213) |
-| Compute Management Platform | A platform for operating compute resources | [v0.19.0](../../tf/zestu/index.md) |
 | Container Management | Manages clusters, nodes, workloads, Helm applications, CRDs, namespaces, and other core Kubernetes features. | [v0.52.0](../../kpanda/intro/release-notes.md#v0520) |
 | Device Management | A Kubernetes cloud native infrastructure management component built for intelligent computing centers, enabling unified management of hosts, switches, and other hardware resources. | [v0.7.2](../../topohub/intro/release-notes.md#v072) |
 | Container Registry | Used to store images for K8s, DevOps, and container application development. | [v0.26.0](../../kangaroo/intro/release-notes.md#v0260) |
 | Cloud Native Network | Supports multiple CNI combination solutions for different Linux kernels. | [v0.19.3](../../network/intro/release-notes.md) |
 | Cloud Native Storage | Provides unified data storage services, supporting file, object, block, and local storage, easily integrating with storage vendor solutions. | [v1.1.2](../../storage/hwameistor/release-notes.md) |
-| Billing Center | A billing and invoice management system | [v0.20.1](../../tf/leopard/index.md) |
 | Global Management | Responsible for user access control, permissions, workspace and hierarchy, audit logs, and custom appearance. | [v1.52.0](../../ghippo/intro/release-notes.md#v1520) |
 | Insight | Provides rich dashboards, scene monitoring, data querying, and alert information. | [v1.46.0](../../insight/intro/release-notes.md#v1460) |
 
