@@ -7,7 +7,7 @@ site_name: DaoCloud Enterprise Download
 site_url: https://docs.daocloud.io/download/
 site_author: DaoCloud
 site_description: >-
-  DaoCloud Enterprise 5.0 下一代容器化平台集大成者，引领云原生浪潮，推动数字化转型。
+  DaoCloud Enterprise 5.0 is a next-generation container platform that leads the cloud native wave and drives digital transformation.
 
 # copyright
 copyright: Copyright &copy; 2016 - 2023 DaoCloud
@@ -82,7 +82,7 @@ markdown_extensions:
   - tables
   - toc:
       permalink: true
-      title: 导航
+      title: Navigation
       toc_depth: 5
   - pymdownx.arithmatex:
       generic: true
