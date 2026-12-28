@@ -20,7 +20,7 @@ This page provides downloadable offline packages for various versions of Kafka.
 | [v0.23.0](../../../middleware/kafka/release-notes.md) | <font color=green>ARM 64</font> | 1.05 GB | [:arrow_down: kafka_0.23.0_arm64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-kafka_0.23.0_arm64.tar) | [:arrow_down: kafka_0.23.0_arm64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-kafka_0.23.0_arm64_checksum.sha512sum) | 2025-03-11 |
 | [v0.23.0](../../../middleware/kafka/release-notes.md) | AMD 64 | 1.07 GB | [:arrow_down: kafka_0.23.0_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-kafka_0.23.0_amd64.tar) | [:arrow_down: kafka_0.23.0_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-kafka_0.23.0_amd64_checksum.sha512sum) | 2025-03-11 |
 
-??? note "Click to view historical releases"
+??? note "Click to view legacy releases"
 
     | Version | Architecture | Size | Package   | Checksum | Date |
     | ------ | ------------ | ----- | ---------- | ------- | ---- |

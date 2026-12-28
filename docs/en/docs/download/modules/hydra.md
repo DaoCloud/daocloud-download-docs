@@ -20,7 +20,7 @@ On this page, you can download the offline packages of each version of the LLM S
 | [v0.21.3](../../hydra/intro/release-notes.md) | <font color="green">ARM 64</font> | 6.44 GB | [:arrow_down: hydra_v0.21.3_arm64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/hydra_v0.21.3_arm64.tar) | [:arrow_down: hydra_v0.21.3_arm64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/hydra_v0.21.3_arm64_checksum.sha512sum) | 2026-12-08 |
 | [v0.21.3](../../hydra/intro/release-notes.md) | AMD 64 | 6.86 GB | [:arrow_down: hydra_v0.21.3_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/hydra_v0.21.3_amd64.tar) | [:arrow_down: hydra_v0.21.3_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/hydra_v0.21.3_amd64_checksum.sha512sum) | 2026-12-08 |
 
-??? note "Click to view historical releases"
+??? note "Click to view legacy releases"
 
     | Version | Architecture | Size | Package   | Checksum | Date |
     | ------ | ------------ | ----- | --------- | -------- | ---- |

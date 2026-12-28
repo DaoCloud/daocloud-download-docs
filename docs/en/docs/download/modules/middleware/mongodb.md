@@ -18,7 +18,7 @@ This page provides offline packages for various versions of MongoDB.
 | [v0.16.2](../../../middleware/mongodb/release-notes.md) | <font color=green>ARM 64</font> | 359.88 MB | [:arrow_down: mongodb_0.16.2_arm64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-mongodb_0.16.2_arm64.tar) | [:arrow_down: mongodb_0.16.2_arm64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-mongodb_0.16.2_arm64_checksum.sha512sum) | 2025-05-13 |
 | [v0.16.2](../../../middleware/mongodb/release-notes.md) | AMD 64 | 383.70 MB | [:arrow_down: mongodb_0.16.2_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-mongodb_0.16.2_amd64.tar) | [:arrow_down: mongodb_0.16.2_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-mongodb_0.16.2_amd64_checksum.sha512sum) | 2025-05-13 |
 
-??? note "Click to view historical releases"
+??? note "Click to view legacy releases"
 
     | Version | Architecture | Size | Package   | Checksum | Date |
     | ------ | ------------ | ----- | --------- | -------- | ---- |

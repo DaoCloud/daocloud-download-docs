@@ -17,7 +17,7 @@ On this page, you can download offline packages for different versions of the co
 | [0.24.2](../../kangaroo/intro/release-notes.md) | AMD 64 | 345.03 MB | [:arrow_down: kangaroo_0.24.2_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/kangaroo_0.24.2_amd64.tar) | [:arrow_down: kangaroo_0.24.2_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/kangaroo_0.24.2_amd64_checksum.sha512sum) | 2026-11-24 |
 | [v0.22.0](../../kangaroo/intro/release-notes.md) | AMD 64 | 349.21 MB | [:arrow_down: kangaroo_0.22.0_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/kangaroo_0.22.0_amd64.tar) | [:arrow_down: kangaroo_0.22.0_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/kangaroo_0.22.0_amd64_checksum.sha512sum) | 2024-10-11 |
 
-??? note "Click to view historical releases"
+??? note "Click to view legacy releases"
 
     | Version | Architecture | Size | Package | Checksum | Date |
     | ------- | ------------ | ---- | ------- | ------ | ------ |

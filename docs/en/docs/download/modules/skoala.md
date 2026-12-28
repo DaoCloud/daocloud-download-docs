@@ -20,7 +20,7 @@ On this page, you can download offline packages for various versions of the micr
 | [v0.57.2](../../skoala/intro/release-notes.md) | <font color="green">ARM 64</font> | 3.21 GB | [:arrow_down: skoala_v0.57.2_arm64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/skoala_v0.57.2_arm64.tar) | [:arrow_down: skoala_v0.57.2_arm64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/skoala_v0.57.2_arm64_checksum.sha512sum) | 2026-09-15 |
 | [v0.57.2](../../skoala/intro/release-notes.md) | AMD 64 | 3.29 GB | [:arrow_down: skoala_v0.57.2_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/skoala_v0.57.2_amd64.tar) | [:arrow_down: skoala_v0.57.2_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/skoala_v0.57.2_amd64_checksum.sha512sum) | 2026-09-15 |
 
-??? note "Click to view historical releases"
+??? note "Click to view legacy releases"
 
     | Version  | Architecture | Size | Package | Checksum | Date |
     |----------|--------------|------|---------|----------|------|

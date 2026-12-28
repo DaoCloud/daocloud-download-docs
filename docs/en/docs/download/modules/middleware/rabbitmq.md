@@ -20,7 +20,7 @@ This page allows you to download offline packages for different versions of Rabb
 | [v0.27.2](../../../middleware/rabbitmq/release-notes.md) | <font color=green>ARM 64</font> | 298.41 MB | [:arrow_down: rabbitmq_0.27.2_arm64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-rabbitmq_0.27.2_arm64.tar) | [:arrow_down: rabbitmq_0.27.2_arm64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-rabbitmq_0.27.2_arm64_checksum.sha512sum) | 2025-05-13 |
 | [v0.27.2](../../../middleware/rabbitmq/release-notes.md) | AMD 64 | 306.52 MB | [:arrow_down: rabbitmq_0.27.2_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-rabbitmq_0.27.2_amd64.tar) | [:arrow_down: rabbitmq_0.27.2_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-rabbitmq_0.27.2_amd64_checksum.sha512sum) | 2025-05-13 |
 
-??? note "Click to view historical releases"
+??? note "Click to view legacy releases"
 
     | Version | Architecture | Size | Package   | Checksum | Date |
     | ------ | ------------ | ----- | ---------- | ------- | ---- |

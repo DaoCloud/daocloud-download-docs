@@ -9,7 +9,7 @@ hide:
 
 This page provides offline installation packages and checksum files for d.run AI OS.
 
-[Return to Download Index](../index.md#download-drun-ai-os){ .md-button } [More Historical Versions](./index.md){ .md-button }
+[Return to Download Index](../index.md#download-drun-ai-os){ .md-button } [More Legacy Versions](./index.md){ .md-button }
 
 ## Download
 

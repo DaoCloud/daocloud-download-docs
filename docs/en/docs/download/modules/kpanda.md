@@ -20,7 +20,7 @@ This page provides offline packages for different versions of the Container Mana
 | [v0.50.1](../../kpanda/intro/release-notes.md) | <font color="green">ARM 64</font> | 770.55 MB | [:arrow_down: kpanda_0.50.1_arm64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/kpanda_0.50.1_arm64.tar) | [:arrow_down: kpanda_0.50.1_arm64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/kpanda_0.50.1_arm64_checksum.sha512sum) | 2026-09-27 |
 | [v0.50.1](../../kpanda/intro/release-notes.md) | AMD 64 | 793.84 MB | [:arrow_down: kpanda_0.50.1_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/kpanda_0.50.1_amd64.tar) | [:arrow_down: kpanda_0.50.1_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/kpanda_0.50.1_amd64_checksum.sha512sum) | 2026-09-27 |
 
-??? note "Click to view historical releases"
+??? note "Click to view legacy releases"
 
     | Version  | Architecture | Size | Package | Checksum | Date |
     |----------|--------------|------|---------|----------|------|

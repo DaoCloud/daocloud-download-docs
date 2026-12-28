@@ -17,7 +17,7 @@ This page provides offline packages for different versions of the Cluster Inspec
 | [v0.16.0](../../kpanda/intro/release-notes.md) | AMD 64 | 281.48 MB | [:arrow_down: kcollie_v0.16.0_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/kcollie_v0.16.0_amd64.tar) | [:arrow_down: kcollie_v0.16.0_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/kcollie_v0.16.0_amd64_checksum.sha512sum) | 2026-04-30 |
 | [v0.15.0](../../kpanda/intro/release-notes.md) | AMD 64 | 272.74 MB | [:arrow_down: kcollie_v0.15.0_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/kcollie_v0.15.0_amd64.tar) | [:arrow_down: kcollie_v0.15.0_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/kcollie_v0.15.0_amd64_checksum.sha512sum) | 2026-04-01 |
 
-??? note "Click to view historical releases"
+??? note "Click to view legacy releases"
 
     | Version | Architecture | Size | Package | Checksum | Date |
     |---------|--------------|------|---------|----------|------|

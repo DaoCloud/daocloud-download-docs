@@ -5,7 +5,7 @@ hide:
   - toc
 ---
 
-# Addon Historical Versions
+# Addon Legacy Versions
 
 This page lists all the Addon offline packages released by DaoCloud.
 You can choose and download the one you need.
@@ -34,7 +34,7 @@ You can choose and download the one you need.
 | standard-addon-offline-package-v0.45.0-arm64.tar.gz | v0.45.0 | <font color="green">ARM 64</font> | 28.02 GB | [:arrow_right: Go to Download](./v0.45.0.md) | 2026-10-29 |
 | standard-addon-offline-package-v0.45.0-amd64.tar.gz | v0.45.0 | AMD 64 | 39.06 GB | [:arrow_right: Go to Download](./v0.45.0.md) | 2026-10-29 |
 
-??? note "Click to view historical releases"
+??? note "Click to view legacy releases"
 
     | Filename | Version | Architecture | Size | Download | Date |
     | -------- | ------- | ------------ | ---- | -------- | ---- |

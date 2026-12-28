@@ -16,7 +16,7 @@ This page provides offline installation packages for different versions of the C
 | [v0.7.0](../../clawos/intro/release-notes.md) | <font color="green">ARM 64</font> | 2.40 GB | [:arrow_down: agentclaw_v0.7.0_arm64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/agentclaw_v0.7.0_arm64.tar) | [:arrow_down: agentclaw_v0.7.0_arm64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/agentclaw_v0.7.0_arm64_checksum.sha512sum) | 2026-10-13 |
 | [v0.7.0](../../clawos/intro/release-notes.md) | AMD 64 | 2.38 GB | [:arrow_down: agentclaw_v0.7.0_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/agentclaw_v0.7.0_amd64.tar) | [:arrow_down: agentclaw_v0.7.0_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/agentclaw_v0.7.0_amd64_checksum.sha512sum) | 2026-10-13 |
 
-??? note "Click to view historical releases"
+??? note "Click to view legacy releases"
 
     | Version | Architecture | Size | Package | Checksum | Date |
     | ------ | ------------ | ---- | ------- | -------- | ---- |

@@ -26,7 +26,7 @@ On this page, you can download offline packages for various versions of the baiz
 | [v0.32.0](../../baize/intro/release-notes.md) | <font color=green>ARM 64</font> | 1.55 GB | [:arrow_down: baize_v0.32.0_arm64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/baize_v0.32.0_arm64.tar) | [:arrow_down: baize_v0.32.0_arm64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/baize_v0.32.0_arm64_checksum.sha512sum) | 2026-11-27 |
 | [v0.32.0](../../baize/intro/release-notes.md) | AMD 64 | 1.65 GB | [:arrow_down: baize_v0.32.0_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/baize_v0.32.0_amd64.tar) | [:arrow_down: baize_v0.32.0_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/baize_v0.32.0_amd64_checksum.sha512sum) | 2026-11-27 |
 
-??? note "Click to view historical releases"
+??? note "Click to view legacy releases"
 
     | Version | Architecture | Size | Package | Checksum | Date |
     | ------ | ------------ | ---- | ------- | -------- | ---- |

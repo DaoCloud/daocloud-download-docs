@@ -9,7 +9,7 @@ hide:
 
 This page provides offline installation packages and checksum files for DCE.
 
-[Return to Download Index](../index.md#download-dce-enterprise){ .md-button } [More Historical Versions](./dce5-installer-history.md){ .md-button }
+[Return to Download Index](../index.md#download-dce-enterprise){ .md-button } [More Legacy Versions](./dce5-installer-history.md){ .md-button }
 
 ## Download
 
@@ -79,21 +79,21 @@ DCE includes the following modules, which can be used on-demand to meet various 
 
 | Modules | Description | Versions |
 | ------- | ----------- | -------- |
-| 全局管理 | 负责用户访问控制、权限、工作空间与层级、审计日志、个性化外观设置等 | [v0.51.0](../../ghippo/intro/release-notes.md#v0510) |
-| 容器管理 | 管理集群、节点、工作负载、Helm 应用、CRD、命名空间等 K8s 核心功能 | [v0.51.0](../../kpanda/intro/release-notes.md#v0510) |
-| 可观测性 | 提供丰富的仪表盘、场景监控、数据查询、告警等图文信息 | [v0.45.1](../../insight/intro/release-notes.md#v0451) |
-| 应用工作台 | 基于容器的 DevOps 应用平台，支持 Jenkins, Tekton, GitOps 等流水线作业 | [v0.42.0](../../amamba/intro/release-notes.md#v0420) |
-| 多云编排 | 集中管理多云、混合云、跨云资源的应用编排，具备多云灾备、故障恢复等能力 | [v0.24.0](../../kairship/intro/release-notes.md#v0240) |
-| 微服务引擎 | 提供注册发现、服务治理、配置管理、微服务网关等治理能力 | [v0.57.3](../../skoala/intro/release-notes.md#v0573) |
-| 服务网格 | 基于 Istio 开源技术构建的面向云原生应用的下一代服务网格 | [v0.40.0](../../mspider/intro/release-notes.md#v0400) |
-| 中间件 Elasticsearch | 目前首选的全文搜索引擎 | [v0.29.0](../../middleware/elasticsearch/release-notes.md#v0290) |
-| 中间件 Kafka | 基于开源软件 Kafka 提供的分布式消息队列服务 | [v0.31.0](../../middleware/kafka/release-notes.md#v0310) |
-| 中间件 MySQL | 应用最广泛的开源关系数据库 | [v0.31.0](../../middleware/mysql/release-notes.md#v0310) |
-| 中间件 RabbitMQ | 实现了高级消息队列协议 (AMQP) 的开源消息代理软件 | [v0.34.0](../../middleware/rabbitmq/release-notes.md#v0340) |
-| 中间件 Redis | 一款内存数据库缓存服务 | [v0.31.2](../../middleware/redis/release-notes.md#v0312) |
-| 镜像仓库 | 用于存储 K8s、DevOps 和容器应用开发的镜像 | [v0.26.0](../../kangaroo/intro/release-notes.md) |
-| 网络 | 针对不同的 Linux 内核，支持多种 CNI 组合方案 | [v0.19.2](../../network/intro/release-notes.md) |
-| 存储 | 提供统一数据存储服务，支持文件、对象、块、本地存储，轻松接入存储厂商方案 | [v1.1.1](../../storage/hwameistor/release-notes.md) |
+| Global Management | Responsible for user access control, permissions, workspace and hierarchy, audit logs, and custom appearance. | [v0.51.0](../../ghippo/intro/release-notes.md#v0510) |
+| Container Management | Manages clusters, nodes, workloads, Helm applications, CRDs, namespaces, and other core Kubernetes features. | [v0.51.0](../../kpanda/intro/release-notes.md#v0510) |
+| Insight | Provides rich dashboards, scene monitoring, data querying, and alert information. | [v0.45.1](../../insight/intro/release-notes.md#v0451) |
+| Workbench | A container-based DevOps application platform that supports Jenkins, Tekton, GitOps, and other pipeline jobs. | [v0.42.0](../../amamba/intro/release-notes.md#v0420) |
+| MultiCloud Management | Centralized management of multicloud, hybrid cloud, and cross-cloud resources for application orchestration, with capabilities such as multicloud disaster recovery and fault recovery. | [v0.24.0](../../kairship/intro/release-notes.md#v0240) |
+| Microservice Engine | Provides governance capabilities such as service registration, discovery, configuration management, and microservice gateway. | [v0.57.3](../../skoala/intro/release-notes.md#v0573) |
+| Service Mesh | Next-generation service mesh built on Istio open-source technology for cloud-native applications. | [v0.40.0](../../mspider/intro/release-notes.md#v0400) |
+| Middleware Elasticsearch | Currently the preferred full-text search engine. | [v0.29.0](../../middleware/elasticsearch/release-notes.md#v0290) |
+| Middleware Kafka | Distributed message queue service based on the open-source software Kafka. | [v0.31.0](../../middleware/kafka/release-notes.md#v0310) |
+| Middleware MySQL | The most widely used open-source relational database. | [v0.31.0](../../middleware/mysql/release-notes.md#v0310) |
+| Middleware RabbitMQ | Open-source message broker software that implements the Advanced Message Queuing Protocol (AMQP). | [v0.34.0](../../middleware/rabbitmq/release-notes.md#v0340) |
+| Middleware Redis | An in-memory database caching service. | [v0.31.2](../../middleware/redis/release-notes.md#v0312) |
+| Container Registry | Used to store images for K8s, DevOps, and container application development. | [v0.26.0](../../kangaroo/intro/release-notes.md) |
+| Networking | Supports multiple CNI combination solutions for different Linux kernels. | [v0.19.2](../../network/intro/release-notes.md) |
+| Storage | Provides unified data storage services, supporting file, object, block, and local storage, easily integrating with storage vendor solutions. | [v1.1.1](../../storage/hwameistor/release-notes.md) |
 
 ## More
 

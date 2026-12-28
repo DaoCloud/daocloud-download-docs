@@ -20,7 +20,7 @@ This page provides offline packages for different versions of the device managem
 | [v0.5.0](../../topohub/intro/release-notes.md) | AMD 64 | 51.90 MB | [:arrow_down: topohub-dashboard_v0.5.0_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/topohub-dashboard_v0.5.0_amd64.tar) | [:arrow_down: topohub-dashboard_v0.5.0_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/topohub-dashboard_v0.5.0_amd64_checksum.sha512sum) | 2025-10-29 |
 | [v0.5.0](../../topohub/intro/release-notes.md) | <font color="green">ARM 64</font> | 49.34 MB | [:arrow_down: topohub-dashboard_v0.5.0_arm64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/topohub-dashboard_v0.5.0_arm64.tar) | [:arrow_down: topohub-dashboard_v0.5.0_arm64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/topohub-dashboard_v0.5.0_arm64_checksum.sha512sum) | 2025-10-29 |
 
-??? note "Click to view historical releases"
+??? note "Click to view legacy releases"
 
     | Version  | Architecture | Size | Package | Checksum | Date |
     | ---- | ---- | -------- | ------ | -------- | -------- |

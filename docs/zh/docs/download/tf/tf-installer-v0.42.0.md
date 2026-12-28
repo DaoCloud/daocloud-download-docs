@@ -81,13 +81,11 @@ d.run Token 工厂效能平台包含以下模块，按需即插即用满足各�
 | 大模型服务平台 | 提供从模型部署到运维管理的全生命周期服务，帮助企业和开发者高效地接入和使用各类大模型能力 | [v0.16.0](../../hydra/intro/release-notes.md#v0160) |
 | AI 应用 | 构造智能应用 | [v0.5.0](../../tf/dak/index.md) |
 | InferX | 推理加速管理 | [v0.3.0](../../inferx/index.md) |
-| 算力管理平台 | 运营算力的平台 | [v0.16.0](../../tf/zestu/index.md) |
 | 容器管理 | 管理集群、节点、工作负载、Helm 应用、CRD、命名空间等 K8s 核心功能 | [v0.48.1](../../kpanda/intro/release-notes.md#v0481) |
 | 设备管理 | 面向智算中心打造的 Kubernetes 云原生基础设施管理组件，能够统一管理主机、交换机等硬件资源 | [v0.6.0](../../topohub/intro/release-notes.md#v060) |
 | 镜像仓库 | 用于存储 K8s、DevOps 和容器应用开发的镜像 | [v0.25.0](../../kangaroo/intro/release-notes.md#v0250) |
 | 云原生网络 | 针对不同的 Linux 内核，支持多种 CNI 组合方案 | [v0.16.6](../../network/intro/release-notes.md#v0166) |
 | 云原生存储 | 提供统一数据存储服务，支持文件、对象、块、本地存储，轻松接入存储厂商方案 | [v1.0.2](../../storage/hwameistor/release-notes.md#v102) |
-| 费用中心 | 费用和账单管理系统 | [v0.1.0](../../tf/leopard/index.md) |
 | 全局管理 | 负责用户访问控制、权限、工作空间与层级、审计日志、个性化外观设置等 | [v0.48.0](../../ghippo/intro/release-notes.md#v0480) |
 | 可观测性 | 提供丰富的仪表盘、场景监控、数据查询、告警等图文信息 | [v0.42.2](../../insight/intro/release-notes.md#v0422) |
 

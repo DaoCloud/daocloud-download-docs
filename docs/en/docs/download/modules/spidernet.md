@@ -17,7 +17,7 @@ This page allows you to download the offline packages of various versions of the
 | [v0.19.2](../../network/intro/release-notes.md) | AMD 64 | 52.13 MB | [:arrow_down: spidernet_v0.19.2_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/spidernet_v0.19.2_amd64.tar) | [:arrow_down: spidernet_v0.19.2_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/spidernet_v0.19.2_amd64_checksum.sha512sum) | 2026-10-30 |
 | [v0.19.1](../../network/intro/release-notes.md) | AMD 64 | 52.12 MB | [:arrow_down: spidernet_v0.19.1_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/spidernet_v0.19.1_amd64.tar) | [:arrow_down: spidernet_v0.19.1_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/spidernet_v0.19.1_amd64_checksum.sha512sum) | 2026-09-23 |
 
-??? note "Click to view historical releases"
+??? note "Click to view legacy releases"
 
     | Version  | Architecture | Size | Package | Checksum | Date |
     |----------|--------------|------|---------|----------|------|

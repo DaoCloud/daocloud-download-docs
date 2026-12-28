@@ -21,7 +21,7 @@ On this page, you can download the offline packages of each version of the Ipavo
 | [v0.15.2](../../insight/intro/release-notes.md) | AMD 64 | 47.34 MB | [:arrow_down: ipavo_v0.15.2_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/ipavo_v0.15.2_amd64.tar) | [:arrow_down: ipavo_v0.15.2_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/ipavo_v0.15.2_amd64_checksum.sha512sum) | 2026-10-22 |
 
 
-??? note "Click to view historical releases"
+??? note "Click to view legacy releases"
 
     | Version | Architecture | Size | Package | Checksum | Date |
     | ------- | ------------ | ---- | ------- | -------- | ---- |

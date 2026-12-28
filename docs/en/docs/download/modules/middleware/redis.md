@@ -18,7 +18,7 @@ This page provides downloadable offline packages for various versions of Redis.
 | [v0.27.1](../../../middleware/redis/release-notes.md) | <font color=green>ARM 64</font> | 708.76 MB | [:arrow_down: redis_0.27.1_arm64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-redis_0.27.1_arm64.tar) | [:arrow_down: redis_0.27.1_arm64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-redis_0.27.1_arm64_checksum.sha512sum) | 2025-05-13 |
 | [v0.27.1](../../../middleware/redis/release-notes.md) | AMD 64 | 732.78 MB | [:arrow_down: redis_0.27.1_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-redis_0.27.1_amd64.tar) | [:arrow_down: redis_0.27.1_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/mcamel-redis_0.27.1_amd64_checksum.sha512sum) | 2025-05-13 |
 
-??? note "Click to view historical releases"
+??? note "Click to view legacy releases"
 
     | Version | Architecture | Size | Package   | Checksum | Date |
     | ------ | ------------ | ----- | --------- | -------- | ---- |

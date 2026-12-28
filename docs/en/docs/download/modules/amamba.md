@@ -20,7 +20,7 @@ This page provides downloads for the offline package of different versions of th
 | [v0.41.3](../../amamba/intro/release-notes.md) | <font color="green">ARM 64</font> | 463.83 MB | [:arrow_down: amamba_v0.41.3_arm64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/amamba_v0.41.3_arm64.tar) | [:arrow_down: amamba_v0.41.3_arm64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/amamba_v0.41.3_arm64_checksum.sha512sum) | 2026-08-26 |
 | [v0.41.3](../../amamba/intro/release-notes.md) | AMD 64 | 489.42 MB | [:arrow_down: amamba_v0.41.3_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/amamba_v0.41.3_amd64.tar) | [:arrow_down: amamba_v0.41.3_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/amamba_v0.41.3_amd64_checksum.sha512sum) | 2026-08-26 |
 
-??? note "Click to view historical releases"
+??? note "Click to view legacy releases"
 
     | Version | Architecture | Size | Package   | Checksum | Date |
     | ------ | ------------ | ----- | --------- | -------- | ---- |

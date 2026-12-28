@@ -20,7 +20,7 @@ On this page, you can download the offline packages of various versions of the g
 | [v0.50.1](../../ghippo/intro/release-notes.md) | <font color="green">ARM 64</font> | 450.28 MB | [:arrow_down: ghippo_v0.50.1_arm64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/ghippo_v0.50.1_arm64.tar) | [:arrow_down: ghippo_v0.50.1_arm64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/ghippo_v0.50.1_arm64_checksum.sha512sum) | 2026-11-20 |
 | [v0.50.1](../../ghippo/intro/release-notes.md) | AMD 64 | 456.98 MB | [:arrow_down: ghippo_v0.50.1_amd64.tar](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/ghippo_v0.50.1_amd64.tar) | [:arrow_down: ghippo_v0.50.1_amd64_checksum.sha512sum](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/ghippo_v0.50.1_amd64_checksum.sha512sum) | 2026-11-20 |
 
-??? note "Click to view historical releases"
+??? note "Click to view legacy releases"
 
     | Version | Architecture | Size | Package | Checksum | Date |
     | ------- | ------------ | ---- | ------- | -------- | ---- |
