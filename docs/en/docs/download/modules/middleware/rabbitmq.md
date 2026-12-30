@@ -55,13 +55,13 @@ This page allows you to download offline packages for different versions of Rabb
 In the directory where you downloaded the offline package and checksum file, run the following command to verify the integrity:
 
 ```sh
-echo "$(cat rabbitmq_0.13.1_amd64_checksum.sha512sum)" | sha512sum -c
+echo "$(cat mcamel-rabbitmq_0.13.1_amd64_checksum.sha512sum)" | sha512sum -c
 ```
 
 Upon successful verification, the output will be similar to:
 
 ```none
-rabbitmq_0.13.1_amd64.tar: OK
+mcamel-rabbitmq_0.13.1_amd64.tar: OK
 ```
 
 ## Installation

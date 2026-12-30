@@ -51,13 +51,13 @@ This page provides downloadable offline packages for various versions of Postgre
 To verify the integrity of the downloaded offline package and checksum file, run the following command in the directory:
 
 ```sh
-echo "$(cat postgresql_0.5.1_amd64_checksum.sha512sum)" | sha512sum -c
+echo "$(cat mcamel-postgresql_0.5.1_amd64_checksum.sha512sum)" | sha512sum -c
 ```
 
 If the verification is successful, the printed result will be similar to:
 
 ```none
-postgresql_0.5.1_amd64.tar: OK
+mcamel-postgresql_0.5.1_amd64.tar: OK
 ```
 
 ## Installation

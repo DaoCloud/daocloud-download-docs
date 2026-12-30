@@ -87,8 +87,8 @@ DCE 包含以下模块，按需即插即用满足各类应用场景：
 | 多云编排 | 集中管理多云、混合云、跨云资源的应用编排，具备多云灾备、故障恢复等能力 | [v0.24.0](../../kairship/intro/release-notes.md#v0240) |
 | 微服务引擎 | 提供注册发现、服务治理、配置管理、微服务网关等治理能力 | [v0.50.1](../../skoala/intro/release-notes.md#v0501) |
 | 服务网格 | 基于 Istio 开源技术构建的面向云原生应用的下一代服务网格 | [v0.37.0](../../mspider/intro/release-notes.md#v0370) |
-| 云边协同 | 将云原生能力延伸至边缘，采用边缘节点模式，将数据处理、业务应用、AI模型等下沉到边缘端执行 | [v0.21.0](../../mspider/intro/release-notes.md#v0210) |
-| 设备管理 | 面向智算中心打造的 Kubernetes 云原生基础设施管理组件，能够统一管理主机、交换机等硬件资源 | [v0.5.0](../../mspider/intro/release-notes.md#v050) |
+| 云边协同 | 将云原生能力延伸至边缘，采用边缘节点模式，将数据处理、业务应用、AI模型等下沉到边缘端执行 | [v0.21.0](../../kant/intro/release-notes.md#v0210) |
+| 设备管理 | 面向智算中心打造的 Kubernetes 云原生基础设施管理组件，能够统一管理主机、交换机等硬件资源 | [v0.5.0](../../topohub/intro/release-notes.md#v050) |
 | 中间件 Elasticsearch | 目前首选的全文搜索引擎 | [v0.25.2](../../middleware/elasticsearch/release-notes.md#v0252) |
 | 中间件 Kafka | 基于开源软件 Kafka 提供的分布式消息队列服务 | [v0.26.0](../../middleware/kafka/release-notes.md#v0260) |
 | 中间件 MySQL | 应用最广泛的开源关系数据库 | [v0.27.1](../../middleware/mysql/release-notes.md#v0271) |

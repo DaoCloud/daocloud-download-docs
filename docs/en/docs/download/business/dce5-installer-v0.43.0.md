@@ -57,13 +57,13 @@ After verification, extract:
 === "AMD 64"
 
     ```sh
-    tar -xvf offline-v0.43.0-amd64.tar
+    tar -zxvf offline-v0.43.0-amd64.tar
     ```
 
 === "<font color="green">ARM 64</font>"
 
     ```sh
-    tar -xvf offline-v0.43.0-arm64.tar
+    tar -zxvf offline-v0.43.0-arm64.tar
     ```
 
 - See [DCE Installation Guide](../../install/commercial/start-install.md)

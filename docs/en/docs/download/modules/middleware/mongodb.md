@@ -51,13 +51,13 @@ This page provides offline packages for various versions of MongoDB.
 To verify the integrity of the downloaded offline package and checksum file, run the following command in the directory:
 
 ```sh
-echo "$(cat mongodb_0.3.1_amd64_checksum.sha512sum)" | sha512sum -c
+echo "$(cat mcamel-mongodb_0.3.1_amd64_checksum.sha512sum)" | sha512sum -c
 ```
 
 If the verification is successful, the printed result will be similar to:
 
 ```none
-mongodb_0.3.1_amd64.tar: OK
+mcamel-mongodb_0.3.1_amd64.tar: OK
 ```
 
 ## Installation

@@ -81,14 +81,14 @@ DCE 包含以下模块，按需即插即用满足各类应用场景：
 | 全局管理 | 负责用户访问控制、权限、工作空间与层级、审计日志、个性化外观设置等 | [v0.48.1](../../ghippo/intro/release-notes.md#v0481) |
 | 容器管理 | 管理集群、节点、工作负载、Helm 应用、CRD、命名空间等 K8s 核心功能 | [v0.49.0](../../kpanda/intro/release-notes.md#v0490) |
 | 可观测性 | 提供丰富的仪表盘、场景监控、数据查询、告警等图文信息 | [v0.43.1](../../insight/intro/release-notes.md#v0431) |
-| 大模型服务平台 | 提供从模型部署到运维管理的全生命周期服务，帮助企业和开发者高效地接入和使用各类大模型能力 | [v0.17.1](../../insight/intro/release-notes.md#v0171) |
-| AI Lab | 训推一体化平台，算力资源统一调度，简化 AI 应用开发和部署 | [v0.28.0](../../insight/intro/release-notes.md#v0280) |
+| 大模型服务平台 | 提供从模型部署到运维管理的全生命周期服务，帮助企业和开发者高效地接入和使用各类大模型能力 | [v0.17.1](../../hydra/intro/release-notes.md#v0171) |
+| AI Lab | 训推一体化平台，算力资源统一调度，简化 AI 应用开发和部署 | [v0.28.0](../../baize/intro/release-notes.md#v0280) |
 | 应用工作台 | 基于容器的 DevOps 应用平台，支持 Jenkins, Tekton, GitOps 等流水线作业 | [v0.41.1](../../amamba/intro/release-notes.md#v0411) |
 | 多云编排 | 集中管理多云、混合云、跨云资源的应用编排，具备多云灾备、故障恢复等能力 | [v0.24.0](../../kairship/intro/release-notes.md#v0240) |
 | 微服务引擎 | 提供注册发现、服务治理、配置管理、微服务网关等治理能力 | [v0.56.0](../../skoala/intro/release-notes.md#v0560) |
 | 服务网格 | 基于 Istio 开源技术构建的面向云原生应用的下一代服务网格 | [v0.40.0](../../mspider/intro/release-notes.md#v0400) |
-| 云边协同 | 将云原生能力延伸至边缘，采用边缘节点模式，将数据处理、业务应用、AI模型等下沉到边缘端执行 | [v0.22.0](../../mspider/intro/release-notes.md#v0220) |
-| 设备管理 | 面向智算中心打造的 Kubernetes 云原生基础设施管理组件，能够统一管理主机、交换机等硬件资源 | [v0.6.0](../../mspider/intro/release-notes.md#v060) |
+| 云边协同 | 将云原生能力延伸至边缘，采用边缘节点模式，将数据处理、业务应用、AI模型等下沉到边缘端执行 | [v0.22.0](../../kant/intro/release-notes.md#v0220) |
+| 设备管理 | 面向智算中心打造的 Kubernetes 云原生基础设施管理组件，能够统一管理主机、交换机等硬件资源 | [v0.6.0](../../topohub/intro/release-notes.md#v060) |
 | 中间件 Elasticsearch | 目前首选的全文搜索引擎 | [v0.28.1](../../middleware/elasticsearch/release-notes.md#v0281) |
 | 中间件 Kafka | 基于开源软件 Kafka 提供的分布式消息队列服务 | [v0.31.0](../../middleware/kafka/release-notes.md#v0310) |
 | 中间件 MySQL | 应用最广泛的开源关系数据库 | [v0.31.0](../../middleware/mysql/release-notes.md#v0310) |

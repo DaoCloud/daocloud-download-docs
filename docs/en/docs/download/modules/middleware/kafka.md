@@ -55,13 +55,13 @@ This page provides downloadable offline packages for various versions of Kafka.
 To verify the integrity of the downloaded offline package and checksum file, run the following command in the directory where they are located:
 
 ```sh
-echo "$(cat kafka_0.8.1_amd64_checksum.sha512sum)" | sha512sum -c
+echo "$(cat mcamel-kafka_0.8.1_amd64_checksum.sha512sum)" | sha512sum -c
 ```
 
 If the verification is successful, the printed result will be similar to:
 
 ```none
-kafka_0.8.1_amd64.tar: OK
+mcamel-kafka_0.8.1_amd64.tar: OK
 ```
 
 ## Installation
