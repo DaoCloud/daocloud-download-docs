@@ -5,11 +5,11 @@ hide:
   - navigation
 ---
 
-# d.run Token Factory Platform v0.45.0
+# d.run Token Factory v0.45.0
 
-This page provides offline installation packages and checksum files for d.run Token Factory Platform.
+This page provides offline installation packages and checksum files for d.run Token Factory.
 
-[Return to Download Index](../index.md#download-drun-token-factory-platform){ .md-button } [More Legacy Versions](./index.md){ .md-button }
+[Return to Download Index](../index.md#download-drun-token-factory){ .md-button } [More Legacy Versions](./index.md){ .md-button }
 
 ## Download
 
@@ -70,12 +70,12 @@ After successfully verifying the offline package,
     tar -zxvf offline-v0.45.0-arm64.tar
     ```
 
-- For installation instructions, see [Offline Install d.run Token Factory Platform](https://docs.daocloud.io/en/tf/install/start-install/).
+- For installation instructions, see [Offline Install d.run Token Factory](https://docs.daocloud.io/en/tf/install/start-install/).
 - After successful installation, contact us for a license: email info@daocloud.io or call 400 002 6898.
 
 ## Modules
 
-d.run Token Factory Platform includes the following modules, which can be used on-demand to meet various application scenarios:
+d.run Token Factory includes the following modules, which can be used on-demand to meet various application scenarios:
 
 | Modules | Description | Versions |
 | ---- | --- | ------ |
