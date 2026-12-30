@@ -28,7 +28,7 @@ Go to the download directory of the offline package.
     run the following command to verify the offline package:
 
     ```sh
-    echo "4e810a67268f8e0125a486018c3da8e8165d16cd0206d6d6e0560773caf8983cfe2b0827692e3ac6efbd26345c0bbfed58139ff01affd96d525b59f7967cec5d9 offline. var0-var1" sum -c
+    echo "4e810a67268f8e0125a486018c3da8e8165d16cd0206d6d6e0560773caf8983cfe2b0827692e3ac6efbd26345c0bbfed58139ff01affd96d525b59f797cec5d9  offline-v0.6.0-amd64.tar" | sha512sum -c
     ```
 
     If the verification is successful, it will print:
@@ -42,7 +42,7 @@ Go to the download directory of the offline package.
     run the following command to verify the offline package:
 
     ```sh
-    echo "4c778c6aad168e19bdffec234c5096795b6b7cfa9c5d17c9d9e64cb7ddc526263d6f0d863c631e2e4cc5d205866f29a69d9a38c92b8c751af0ed1db25304ba7d4.offline-varm0" um -c
+    echo "4c778c6aad168e19bdffec234c5096795b6b7cfa9c5d17c9d9e64cb7ddc526263d6f0d863c631e2e4cc5d205866f29a69d9a38c92b8c751af0ed1db25304ba7d  offline-v0.6.0-arm64.tar" | sha512sum -c
     ```
 
     If the verification is successful, it will print:

@@ -27,7 +27,7 @@ Go to the offline installation package download directory.
     Run the following command to verify the installation package:
 
     ```sh
-    echo "6d5a62c50e04449334835375665dbaa0d192d20c8c6b2ea2c6d73a3573130c99e26ef6efe00090b0097effc960bdc01aea3f7866ef8fcb43a5e86fcafbef65fa  offline-v0.31.0-amd64.tar" | sha512sum -c
+    echo "45ac6c2bf44763742d88cdfb988b4b3ea5e63bea15d7cd81d6208154be2a41fe8c428b1d7c97de7d511b1cc9d109518d1ccb7477d91d99ba1544857a1c2dafa0  offline-v0.31.0-amd64.tar" | sha512sum -c
     ```
 
     If the verification is successful, the following will be printed:
@@ -41,7 +41,7 @@ Go to the offline installation package download directory.
     Run the following command to verify the installation package:
 
     ```sh
-    echo "00d63291644014154dc55b13ac8f8d64d8020b4019f002595a80875da5cb270a909104042c5f75731b508138a793c6428682a884d71813e0935f3fffea8a53f7  offline-v0.31.0-arm64.tar" | sha512sum -c
+    echo "895828e56b64f2e8a69ad65079773b1636dc7b0cf8f16a9521d157f94af87221d8fdbf172ae4f376b1fcdb39b021afcbac71404a775485eb0002ca02d2ce2c0a  offline-v0.31.0-arm64.tar" | sha512sum -c
     ```
 
     If the verification is successful, the following will be printed:

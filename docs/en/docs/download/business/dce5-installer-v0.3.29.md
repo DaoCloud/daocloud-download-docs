@@ -28,7 +28,7 @@ Go to the download directory of the offline package.
      run the following command to verify the offline package:
 
      ```sh
-     echo "ef7fd779d3b5bc50bccf80e29934002c60f53143319c80dd9aad85fc1404ac7d309997e0d9c829612c1b400cd4d4861fb1b6f91efee8c236ada930cbb44ca1c1 off line-centos7-v0.3.29-amd64.tar" | sha512sum -c
+    echo "ef7fd779d3b5bc50bccf80e29934002c60f53143319c80dd9aad85fc1404ac7d309997e0d9c829612c1b400cd4d4861fb1b6f91efee8c236ada930cbb44ca1c1  offline-centos7-v0.3.29-amd64.tar" | sha512sum -c
      ```
 
      If the verification is successful, it will print:
@@ -42,7 +42,7 @@ Go to the download directory of the offline package.
      run the following command to verify the offline package:
 
      ```sh
-     echo "1cc8b41bfaad23cb1b14170b68ee581d2eb384fe6d803ce34a1a09f1d41e7640768cca8a7f8a3f6a881ecfddaaa73756247676b6e0bc72b7ca651cc855ce2ff4 offline-k ylin-v10sp2-v0.3.29-arm64.tar" | sha512sum -c
+    echo "1cc8b41bfaad23cb1b14170b68ee581d2eb384fe6d803ce34a1a09f1d41e7640768cca8a7f8a3f6a881ecfddaaa73756247676b6e0bc72b7ca651cc855ce2ff4  offline-kylin-v10sp2-v0.3.29-arm64.tar" | sha512sum -c
      ```
 
      If the verification is successful, it will print:

@@ -55,13 +55,13 @@ This page provides downloadable offline packages for various versions of MySQL.
 To verify the integrity of the downloaded offline package and checksum file, run the following command in the directory:
 
 ```sh
-echo "$(cat mysql_0.11.1_amd64_checksum.sha512sum)" | sha512sum -c
+echo "$(cat mcamel-mysql_0.11.1_amd64_checksum.sha512sum)" | sha512sum -c
 ```
 
 If the verification is successful, the printed result will be similar to:
 
 ```none
-mysql_0.11.1_amd64.tar: OK
+mcamel-mysql_0.11.1_amd64.tar: OK
 ```
 
 ## Installation

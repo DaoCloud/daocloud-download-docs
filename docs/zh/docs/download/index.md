@@ -60,20 +60,20 @@ d.run Token 工厂效能平台提供推理服务管理、资源调度和 Token �
 
 | 频道 | 模块 | 文件大小 | 下载 | 更新日期 |
 | --- | ---- | ------ | ---- | ------ |
-| 工作台 | 应用工作台 | 489.48 MB | [:arrow_right: 下载页](./modules/amamba.md) | 2026-11-27 |
-| 容器 | 容器管理 | 792.10 MB | [:arrow_right: 下载页](./modules/kpanda.md) | 2026-12-02 |
-| | 集群巡检 | 174.30 MB | [:arrow_right: 下载页](./modules/kcollie.md) | 2024-09-29 |
-| | 应用备份 | 85.06 MB | [:arrow_right: 下载页](./modules/kcoral.md) | 2024-12-03 |
+| 工作台 | 应用工作台 | 477.05 MB | [:arrow_right: 下载页](./modules/amamba.md) | 2026-11-27 |
+| 容器 | 容器管理 | 717.19 MB | [:arrow_right: 下载页](./modules/kpanda.md) | 2026-12-02 |
+| | 集群巡检 | 289.20 MB | [:arrow_right: 下载页](./modules/kcollie.md) | 2026-12-28 |
+| | 应用备份 | 86.59 MB | [:arrow_right: 下载页](./modules/kcoral.md) | 2024-12-03 |
 | | 安全管理 | 167.29 MB | [:arrow_right: 下载页](./modules/dowl.md) | 2023-11-26 |
-| | 多云编排 | 663.57 MB | [:arrow_right: 下载页](./modules/kairship.md) | 2026-12-29 |
-| | 镜像仓库 | 304.16 MB | [:arrow_right: 下载页](./modules/kangaroo.md) | 2026-11-25 |
-| | 云原生网络 | 63.76 MB | [:arrow_right: 下载页](./modules/spidernet.md) | 2026-11-16 |
+| | 多云编排 | 688.31 MB | [:arrow_right: 下载页](./modules/kairship.md) | 2026-12-29 |
+| | 镜像仓库 | 352.27 MB | [:arrow_right: 下载页](./modules/kangaroo.md) | 2026-11-25 |
+| | 云原生网络 | 52.14 MB | [:arrow_right: 下载页](./modules/spidernet.md) | 2026-11-16 |
 | | 云原生存储 | 1.62 GB | [:arrow_right: 下载页](./modules/hwameistor.md)| 2023-11-06 |
 | | 虚拟机 | 1.43 GB | [:arrow_right: 下载页](./modules/virtnest.md) | 2026-12-01 |
-| 微服务 | 可观测性 | 1.83 GB | [:arrow_right: 下载页](./modules/insight.md) | 2026-12-02 |
-| | 仪表盘 | 51 MB | [:arrow_right: 下载页](./modules/ipavo.md) | 2026-11-25 |
+| 微服务 | 可观测性 | 2.30 GB | [:arrow_right: 下载页](./modules/insight.md) | 2026-12-02 |
+| | 仪表盘 | 53.13 MB | [:arrow_right: 下载页](./modules/ipavo.md) | 2026-11-27 |
 | | 微服务引擎 | 3.29 GB | [:arrow_right: 下载页](./modules/skoala.md) | 2026-11-30 |
-| | 服务网格 | 1.25 GB | [:arrow_right: 下载页](./modules/mspider.md) | 2026-11-30 |
+| | 服务网格 | 1.05 GB | [:arrow_right: 下载页](./modules/mspider.md) | 2026-11-30 |
 | 中间件 | Elasticsearch | 1.95 GB | [:arrow_right: 下载页](./modules/middleware/elasticsearch.md) | 2025-12-16 |
 | | Kafka | 1.29 GB | [:arrow_right: 下载页](./modules/middleware/kafka.md) | 2025-12-16 |
 | | MongoDB | 383.35 MB | [:arrow_right: 下载页](./modules/middleware/mongodb.md) | 2025-12-16 |
@@ -82,14 +82,14 @@ d.run Token 工厂效能平台提供推理服务管理、资源调度和 Token �
 | | RabbitMQ |423.20 MB| [:arrow_right: 下载页](./modules/middleware/rabbitmq.md) |2026-09-28|
 | | Redis | 607.47 MB | [:arrow_right: 下载页](./modules/middleware/redis.md) | 2025-12-16 |
 | | RocketMQ | 961.70 MB | [:arrow_right: 下载页](./modules/middleware/rocketmq.md) | 2025-12-16 |
-| 云原生 AI | 大模型服务平台 | 6.86 GB | [:arrow_right: 下载页](./modules/hydra.md) | 2026-11-27 |
+| 云原生 AI | 大模型服务平台 | 6.87 GB | [:arrow_right: 下载页](./modules/hydra.md) | 2026-12-14 |
 | | AI Lab | 1.67 GB | [:arrow_right: 下载页](./modules/baize.md) | 2026-12-29 |
 | | 推理加速 | 21.47 GB | [:arrow_right: 下载页](./modules/inferx.md) | 2026-11-24 |
 | | ClawOS | 2.44 GB | [:arrow_right: 下载页](./modules/agentclaw.md) | 2026-10-28 |
-| 边缘计算 | 云边协同 | 107 MB | [:arrow_right: 下载页](./modules/kant.md) | 2025-06-23 |
-| 管理 | 全局管理 | 498.06 MB | [:arrow_right: 下载页](./modules/ghippo.md) | 2026-12-02 |
-| | 运营管理 | 124.49 MB | [:arrow_right: 下载页](./modules/gmagpie.md) | 2026-12-03 |
-| | 设备管理 | 47.89 MB | [:arrow_right: 下载页](./modules/topohub.md) | 2025-06-27 |
+| 边缘计算 | 云边协同 | 177.30 MB | [:arrow_right: 下载页](./modules/kant.md) | 2025-12-26 |
+| 管理 | 全局管理 | 530.16 MB | [:arrow_right: 下载页](./modules/ghippo.md) | 2026-12-02 |
+| | 运营管理 | 122.90 MB | [:arrow_right: 下载页](./modules/gmagpie.md) | 2026-12-03 |
+| | 设备管理 | 51.91 MB | [:arrow_right: 下载页](./modules/topohub.md) | 2025-12-26 |
 
 !!! note
 

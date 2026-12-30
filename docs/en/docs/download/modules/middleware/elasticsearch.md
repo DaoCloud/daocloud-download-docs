@@ -53,13 +53,13 @@ This page allows you to download offline packages for different versions of Elas
 To verify the integrity of the downloaded offline package and checksum file, run the following command in the directory where they are located:
 
 ```sh
-echo "$(cat elasticsearch_0.10.1_amd64_checksum.sha512sum)" | sha512sum -c
+echo "$(cat mcamel-elasticsearch_0.10.1_amd64_checksum.sha512sum)" | sha512sum -c
 ```
 
 After successful verification, the output will be similar to:
 
 ```none
-elasticsearch_0.10.1_amd64.tar: OK
+mcamel-elasticsearch_0.10.1_amd64.tar: OK
 ```
 
 ## Installation

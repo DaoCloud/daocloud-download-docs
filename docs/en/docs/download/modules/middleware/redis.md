@@ -57,13 +57,13 @@ This page provides downloadable offline packages for various versions of Redis.
 In the directory where you downloaded the offline package and checksum file, run the following command to verify integrity:
 
 ```sh
-echo "$(cat redis_0.11.1_amd64_checksum.sha512sum)" | sha512sum -c
+echo "$(cat mcamel-redis_0.11.1_amd64_checksum.sha512sum)" | sha512sum -c
 ```
 
 Upon successful verification, the result will be printed similar to:
 
 ```none
-redis_0.11.1_amd64.tar: OK
+mcamel-redis_0.11.1_amd64.tar: OK
 ```
 
 ## Installation

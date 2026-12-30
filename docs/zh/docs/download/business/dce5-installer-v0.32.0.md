@@ -93,9 +93,9 @@ DCE 包含以下模块，按需即插即用满足各类应用场景：
 | 镜像仓库 | 用于存储 K8s、DevOps 和容器应用开发的镜像 | [v0.24.1](../../kangaroo/intro/release-notes.md#v0241) |
 | 网络 | 针对不同的 Linux 内核，支持多种 CNI 组合方案 | [v0.16.4](../../network/intro/release-notes.md#v0164) |
 | 存储 | 提供统一数据存储服务，支持文件、对象、块、本地存储，轻松接入存储厂商方案 | [v0.16.4](../../storage/hwameistor/release-notes.md) |
-| AI Lab | 训推一体化平台，算力资源统一调度，简化 AI 应用开发和部署 | [v0.19.1](../../insight/intro/release-notes.md#v0191) |
+| AI Lab | 训推一体化平台，算力资源统一调度，简化 AI 应用开发和部署 | [v0.19.1](../../baize/intro/release-notes.md#v0191) |
 | 大模型服务平台 | 提供从模型部署到运维管理的全生命周期服务，帮助企业和开发者高效地接入和使用各类大模型能力 | [v0.8.0](../../insight/intro/release-notes.md#v080) |
-| 云边协同 | 将云原生能力延伸至边缘，采用边缘节点模式，将数据处理、业务应用、AI模型等下沉到边缘端执行 | [v0.20.0](../../mspider/intro/release-notes.md#v0200) |
+| 云边协同 | 将云原生能力延伸至边缘，采用边缘节点模式，将数据处理、业务应用、AI模型等下沉到边缘端执行 | [v0.20.0](../../kant/intro/release-notes.md#v0200) |
 
 ## 更多
 

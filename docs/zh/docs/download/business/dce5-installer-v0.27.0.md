@@ -91,7 +91,7 @@ DCE 包含以下模块，按需即插即用满足各类应用场景：
 | 中间件 RabbitMQ | 实现了高级消息队列协议 (AMQP) 的开源消息代理软件 | [v0.27.0](../../middleware/rabbitmq/release-notes.md#v0270) |
 | 中间件 Redis | 一款内存数据库缓存服务 | [v0.27.0](../../middleware/redis/release-notes.md#v0270) |
 | 镜像仓库 | 用于存储 K8s、DevOps 和容器应用开发的镜像 | [v0.24.0](../../kangaroo/intro/release-notes.md#v0240) |
-| 网络 | 针对不同的 Linux 内核，支持多种 CNI 组合方案 | [v0.16.2](../../network/intro/release-notes.m#v0162) |
+| 网络 | 针对不同的 Linux 内核，支持多种 CNI 组合方案 | [v0.16.2](../../network/intro/release-notes.md#v0162) |
 | 存储 | 提供统一数据存储服务，支持文件、对象、块、本地存储，轻松接入存储厂商方案 | [v0.16.2](../../storage/hwameistor/release-notes.md) |
 
 ## 更多
