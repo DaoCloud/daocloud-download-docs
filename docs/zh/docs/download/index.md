@@ -72,7 +72,7 @@ d.run Token 工厂效能平台提供推理服务管理、资源调度和 Token �
 | | 虚拟机 | 1.43 GB | [:arrow_right: 下载页](./modules/virtnest.md) | 2026-12-01 |
 | 微服务 | 可观测性 | 2.30 GB | [:arrow_right: 下载页](./modules/insight.md) | 2026-12-02 |
 | | 仪表盘 | 53.13 MB | [:arrow_right: 下载页](./modules/ipavo.md) | 2026-11-27 |
-| | 微服务引擎 | 3.29 GB | [:arrow_right: 下载页](./modules/skoala.md) | 2026-11-30 |
+| | 微服务引擎 | 3.29 GB | [:arrow_right: 下载页](./modules/skoala.md) | 2026-12-30 |
 | | 服务网格 | 1.05 GB | [:arrow_right: 下载页](./modules/mspider.md) | 2026-11-30 |
 | 中间件 | Elasticsearch | 1.95 GB | [:arrow_right: 下载页](./modules/middleware/elasticsearch.md) | 2025-12-16 |
 | | Kafka | 1.29 GB | [:arrow_right: 下载页](./modules/middleware/kafka.md) | 2025-12-16 |
