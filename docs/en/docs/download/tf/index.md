@@ -5,9 +5,9 @@ hide:
   - toc
 ---
 
-# d.run Token Factory
+# d.run Token Factory Platform
 
-This page lists all released offline packages of d.run Token Factory. You can download them as needed:
+This page lists all released offline packages of d.run Token Factory Platform. You can download them as needed:
 
 | Filename | Version | Architecture | Size | Download | Date |
 | ------- | --- | ---- | ------ | --- | ------- |

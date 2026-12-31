@@ -18,9 +18,9 @@ Currently, only offline packages are provided in the download center. For online
 
     To download legacy dependencies, change the version number in the URL file name, for example `v0.38.0` in `prerequisite_v0.38.0_arm64.tar.gz`.
 
-## Download d.run Token Factory
+## Download d.run Token Factory Platform
 
-d.run Token Factory provides inference service management, resource scheduling, and Token usage statistics. See [legacy versions](./tf/index.md).
+d.run Token Factory Platform provides inference service management, resource scheduling, and Token usage statistics. See [legacy versions](./tf/index.md).
 
 | Latest Package | Version | Download | Date |
 | ----- | ----- | ---- | --------- |
