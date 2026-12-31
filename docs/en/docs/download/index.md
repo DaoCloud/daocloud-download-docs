@@ -10,7 +10,7 @@ Currently, only offline packages are provided in the download center. For online
 ## Download Dependencies
 
 | Latest Package | Version | Size | Download | Date |
-| ------ | ---- | ---- | ---- |-------- |
+| -------- | ---- | ------ | ---- | ------- |
 | prerequisite_v1.47.0_amd64.tar.gz | v1.47.0 | 150.62 MB | [:arrow_down: Download](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/dce5/prerequisite_v1.47.0_amd64.tar.gz) | 2026-12-08 |
 | prerequisite_v1.47.0_arm64.tar.gz | v1.47.0 | 133.98 MB | [:arrow_down: Download](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/dce5/prerequisite_v1.47.0_arm64.tar.gz) | 2026-12-08 |
 
@@ -77,7 +77,7 @@ The numerous modules can be downloaded separately to upgrade each module on dema
 | | Virtual Machine | 1.43 GB | [:arrow_right: Go to Download](./modules/virtnest.md) | 2026-12-01 |
 | Microservice | Insight | 2.30 GB | [:arrow_right: Go to Download](./modules/insight.md) | 2026-12-02 |
 | | Ipavo | 53.13 MB | [:arrow_right: Go to Download](./modules/ipavo.md) | 2026-11-27 |
-| | Microservice Engine | 3.29 GB | [:arrow_right: Go to Download](./modules/skoala.md) | 2026-11-30 |
+| | Microservice Engine | 3.29 GB | [:arrow_right: Go to Download](./modules/skoala.md) | 2026-12-30 |
 | | Service Mesh | 1.05 GB | [:arrow_right: Go to Download](./modules/mspider.md) | 2026-11-30 |
 | Middleware | Elasticsearch | 1.95 GB | [:arrow_right: Go to Download](./modules/middleware/elasticsearch.md) | 2025-12-16 |
 | | Kafka | 1.29 GB | [:arrow_right: Go to Download](./modules/middleware/kafka.md) | 2025-12-16 |
@@ -100,5 +100,3 @@ The numerous modules can be downloaded separately to upgrade each module on dema
 
     - After upgrading the module, you may need to [re-import the license and activate it](../dce/license0.md).
     - If you have any questions, [provide feedback](https://github.com/DaoCloud/DaoCloud-docs/issues).
-
-[Installation Guide](../install/index.md){ .md-button .md-button--primary }

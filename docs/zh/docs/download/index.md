@@ -5,7 +5,7 @@
 ## 下载前置依赖包
 
 | 最新离线包 | 版本 | 文件大小 | 下载 | 更新日期 |
-| ------ | ---- | ---- | ---- |-------- |
+| -------- | ---- | ------ | ---- | ------- |
 | prerequisite_v1.47.0_amd64.tar.gz | v1.47.0 | 150.62 MB | [:arrow_down: 下载](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/dce5/prerequisite_v1.47.0_amd64.tar.gz) | 2026-12-08 |
 | prerequisite_v1.47.0_arm64.tar.gz | v1.47.0 | 133.98 MB | [:arrow_down: 下载](https://qiniu-download-public.daocloud.io/DaoCloud_Enterprise/dce5/prerequisite_v1.47.0_arm64.tar.gz) | 2026-12-08 |
 
@@ -79,7 +79,7 @@ d.run Token 工厂效能平台提供推理服务管理、资源调度和 Token �
 | | MongoDB | 383.35 MB | [:arrow_right: 下载页](./modules/middleware/mongodb.md) | 2025-12-16 |
 | | MySQL | 1.83 GB | [:arrow_right: 下载页](./modules/middleware/mysql.md) | 2025-12-16 |
 | | PostgreSQL | 974.28 MB | [:arrow_right: 下载页](./modules/middleware/postgresql.md) | 2025-12-16 |
-| | RabbitMQ |423.20 MB| [:arrow_right: 下载页](./modules/middleware/rabbitmq.md) |2026-09-28|
+| | RabbitMQ | 423.20 MB | [:arrow_right: 下载页](./modules/middleware/rabbitmq.md) | 2026-09-28 |
 | | Redis | 607.47 MB | [:arrow_right: 下载页](./modules/middleware/redis.md) | 2025-12-16 |
 | | RocketMQ | 961.70 MB | [:arrow_right: 下载页](./modules/middleware/rocketmq.md) | 2025-12-16 |
 | 云原生 AI | 大模型服务平台 | 6.87 GB | [:arrow_right: 下载页](./modules/hydra.md) | 2026-12-14 |
@@ -95,5 +95,3 @@ d.run Token 工厂效能平台提供推理服务管理、资源调度和 Token �
 
     - 升级子模块之后，可能需要[重新灌入 License 并激活](../dce/license0.md)。
     - 若有任何疑问，请[提出反馈](https://github.com/DaoCloud/DaoCloud-docs/issues)。
-
-[安装教程](../install/index.md){ .md-button .md-button--primary }
