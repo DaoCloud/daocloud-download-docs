@@ -80,7 +80,6 @@ d.run Token Factory Platform includes the following modules, which can be used o
 | Modules | Description | Versions |
 | ---- | --- | ------ |
 | LLM Studio | Provides end-to-end lifecycle services from model deployment to operation and maintenance, helping enterprises and developers efficiently integrate and use various large model capabilities. | [v0.16.0](../../hydra/intro/release-notes.md#v0160) |
-| AI Apps | Build intelligent applications | [v0.5.0](../../tf/dak/index.md) |
 | InferX | Inference acceleration management | [v0.3.0](../../inferx/index.md) |
 | Container Management | Manages clusters, nodes, workloads, Helm applications, CRDs, namespaces, and other core Kubernetes features. | [v0.48.1](../../kpanda/intro/release-notes.md#v0481) |
 | Device Management | A Kubernetes cloud native infrastructure management component built for intelligent computing centers, enabling unified management of hosts, switches, and other hardware resources. | [v0.6.0](../../topohub/intro/release-notes.md#v060) |
